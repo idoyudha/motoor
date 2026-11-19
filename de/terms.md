@@ -15,7 +15,7 @@ description: "Die Regeln für die Nutzung von Motoor, was Premium umfasst und wo
 
 <p class="mt-doc__meta">Dies ist eine Übersetzung. Weicht sie von der <a href="{{ '/terms/' | relative_url }}">englischen Fassung</a> ab, gilt die englische Fassung.</p>
 
-<div class="mt-note"><strong>Kurz gesagt.</strong> Motoor ist ein Fahrtenbuch für Ihre Fahrzeuge. Ihre Einträge gehören Ihnen, und Sie können sie jederzeit exportieren, in jedem Tarif. Premium wird über Google Play oder den App Store abgerechnet, und Sie können es dort jederzeit kündigen. Erinnerungen sind eine Orientierung: Prüfen Sie immer den offiziellen Wartungsplan Ihres Fahrzeugs.</div>
+<div class="mt-note"><strong>Kurz gesagt.</strong> Motoor ist ein Fahrtenbuch für Ihre Fahrzeuge. Ihre Einträge gehören Ihnen, und Sie können jederzeit eine Kopie davon bei uns anfordern, in jedem Tarif. Premium wird über Google Play oder den App Store abgerechnet, und Sie können es dort jederzeit kündigen. Erinnerungen sind eine Orientierung: Prüfen Sie immer den offiziellen Wartungsplan Ihres Fahrzeugs.</div>
 
 ## Zustimmung zu diesen Bedingungen
 
@@ -29,11 +29,11 @@ Sie müssen mindestens {{ p.min_age }} Jahre alt sein, um Motoor zu nutzen. Wenn
 
 ## Ihr Konto
 
-Sie melden sich mit Google an, unter iOS auch mit Apple, oder mit Ihrer E-Mail-Adresse und einem Passwort. Ein Konto ist nötig, um Fahrzeuge anzulegen und Ihr Fahrtenbuch zu exportieren. Schützen Sie Ihr Passwort und Ihr Google- oder Apple-Konto: Wer sich damit anmelden kann, kann Ihr Fahrtenbuch öffnen. Schreiben Sie uns an [{{ dev.email }}](mailto:{{ dev.email }}), wenn Sie glauben, dass jemand anderes Ihr Konto benutzt hat.
+Sie melden sich mit Google an, unter iOS auch mit Apple, oder mit Ihrer E-Mail-Adresse und einem Passwort. Ein Konto ist nötig, um Fahrzeuge anzulegen. Schützen Sie Ihr Passwort und Ihr Google- oder Apple-Konto: Wer sich damit anmelden kann, kann Ihr Fahrtenbuch öffnen. Schreiben Sie uns an [{{ dev.email }}](mailto:{{ dev.email }}), wenn Sie glauben, dass jemand anderes Ihr Konto benutzt hat.
 
 ## Free und Premium
 
-**Free** bietet Ihnen ein vollständiges Fahrtenbuch für ein aktives Fahrzeug: Tanken und Laden, Wartungen, Kosten, Erinnerungen, Verlauf und Export.
+**Free** bietet Ihnen ein vollständiges Fahrtenbuch für ein aktives Fahrzeug: Tanken und Laden, Wartungen, Kosten, Erinnerungen und Verlauf.
 
 **Premium** hebt die Fahrzeuggrenze auf und bietet zusätzliche Funktionen wie das Scannen von Belegen, das Teilen des Fahrzeugverlaufs und die Übertragung eines Fahrzeugs. Es kostet **1,30 US$ pro Monat** oder **10,80 US$ pro Jahr**. Die Preise sind in US-Dollar festgelegt; der Store kann sie in Ihrer Landeswährung anzeigen und lokale Steuern hinzufügen.
 
@@ -50,7 +50,7 @@ Wenn wir den Preis ändern, informiert Sie der Store, bevor der neue Preis für 
 
 Alles, was Sie in Motoor eingeben (Fahrzeuge, Einträge, Fotos, Belege und Notizen), sind Ihre Inhalte, und sie gehören Ihnen. Sie erteilen uns eine beschränkte Lizenz, Ihre Inhalte zu speichern, zu sichern und zu synchronisieren und sie Ihnen sowie den Personen anzuzeigen, mit denen Sie sie teilen. Für nichts anderes verwenden wir sie.
 
-Sie können Ihr Fahrtenbuch jederzeit unter **Einstellungen → Export und Sicherung** als CSV oder als PDF-Wartungsheft mit angehängten Belegen exportieren, in Free und Premium.
+Sie können jederzeit per E-Mail an [{{ dev.email }}](mailto:{{ dev.email }}) eine Kopie Ihres Fahrtenbuchs, einschließlich der Belege, anfordern, in Free und Premium.
 
 Sie sind für Ihre Inhalte verantwortlich. Laden Sie nichts hoch, wozu Ihnen die Rechte fehlen.
 
@@ -89,7 +89,7 @@ Wir können ein Konto sperren oder schließen, das gegen diese Regeln verstößt
 
 Motoor funktioniert offline, und Ihr Fahrtenbuch bleibt auf Ihrem Telefon. Anmeldung, Sicherung, Belegscan, Teilen und Übertragungen brauchen eine Verbindung und unsere Server.
 
-Wir bemühen uns, Motoor am Laufen zu halten, können aber nicht versprechen, dass es immer verfügbar oder fehlerfrei ist. Wir können Funktionen ändern, hinzufügen oder einstellen. Wenn wir eine Funktion, auf die Sie sich verlassen, oder Motoor insgesamt einstellen, kündigen wir das, wo möglich, in der App an, damit Sie Zeit haben, Ihr Fahrtenbuch zu exportieren.
+Wir bemühen uns, Motoor am Laufen zu halten, können aber nicht versprechen, dass es immer verfügbar oder fehlerfrei ist. Wir können Funktionen ändern, hinzufügen oder einstellen. Wenn wir eine Funktion, auf die Sie sich verlassen, oder Motoor insgesamt einstellen, kündigen wir das, wo möglich, in der App an, damit Sie Zeit haben, eine Kopie Ihres Fahrtenbuchs anzufordern.
 
 ## Konto löschen
 

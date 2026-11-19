@@ -132,7 +132,7 @@ Chúng tôi chỉ sử dụng thông tin của bạn để:
 
 Theo Luật Bảo vệ Dữ liệu Cá nhân của Indonesia (Luật số 27 năm 2022) và các luật tương tự tại nơi bạn sinh sống, bạn có quyền truy cập dữ liệu cá nhân của mình, chỉnh sửa, yêu cầu xóa và rút lại sự đồng ý. Trong Motoor:
 
-- **Truy cập và sao chép:** xuất sổ theo dõi dưới dạng CSV, hoặc lịch sử bảo dưỡng dạng PDF kèm hóa đơn, từ **Cài đặt → Xuất và sao lưu**.
+- **Truy cập và sao chép:** gửi email cho chúng tôi tại [{{ dev.email }}](mailto:{{ dev.email }}) từ địa chỉ bạn dùng để đăng nhập, và chúng tôi sẽ gửi cho bạn một bản sao sổ theo dõi, kèm cả hóa đơn.
 - **Chỉnh sửa:** sửa bất kỳ xe, mục ghi hay nhắc nhở nào trong ứng dụng, và sửa tên của bạn trong **Cài đặt → Hồ sơ**.
 - **Xóa:** xóa từng mục ghi trong ứng dụng, hoặc xóa toàn bộ tài khoản (xem bên dưới).
 

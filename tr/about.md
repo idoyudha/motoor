@@ -21,7 +21,7 @@ Motoor; otomobilleriniz, motosikletleriniz, bisikletleriniz ve elektrikli araçl
 
 ## İnandıklarımız
 
-**Kayıtlarınız asla rehin tutulmaz.** Kayıt, geçmiş ve dışa aktarma Free’de eksiksizdir. Kayıt defteriniz sizindir ve onu istediğiniz zaman yanınızda götürebilirsiniz.
+**Kayıtlarınız asla rehin tutulmaz.** Kayıt ve geçmiş Free’de eksiksizdir. Kayıt defteriniz sizindir: bizden isteyin, istediğiniz zaman size bir kopyasını gönderelim.
 
 **Onayınız olmadan hiçbir şey oluşturulmaz.** Motoor önerir, siz karar verirsiniz. Önerilen bir plan veya taranan bir fiş yalnızca siz onayladığınızda kaydedilir.
 

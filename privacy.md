@@ -128,7 +128,7 @@ We use your information only to:
 
 Under Indonesia’s Personal Data Protection Law (Law No. 27 of 2022) and similar laws where you live, you have the right to access your personal data, correct it, have it deleted, and withdraw consent. In Motoor:
 
-- **Access and copy:** export your logbook as CSV, or as a PDF service history with receipts attached, from **Settings → Export and backup**.
+- **Access and copy:** email us at [{{ dev.email }}](mailto:{{ dev.email }}) from the address you sign in with, and we’ll send you a copy of your logbook, receipts included.
 - **Correct:** edit any vehicle, entry or reminder in the app, and your name in **Settings → Profile**.
 - **Delete:** delete single entries in the app, or delete your whole account (below).
 

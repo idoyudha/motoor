@@ -15,7 +15,7 @@ description: "Les règles d’utilisation de Motoor, ce que comprend Premium, et
 
 <p class="mt-doc__meta">Ceci est une traduction. En cas de divergence avec la <a href="{{ '/terms/' | relative_url }}">version anglaise</a>, la version anglaise fait foi.</p>
 
-<div class="mt-note"><strong>En bref.</strong> Motoor est un carnet d’entretien pour vos véhicules. Vos données vous appartiennent et vous pouvez les exporter à tout moment, quelle que soit la formule. Premium est facturé par Google Play ou l’App Store, et vous pouvez le résilier là-bas quand vous voulez. Les rappels sont indicatifs : vérifiez toujours le plan d’entretien officiel de votre véhicule.</div>
+<div class="mt-note"><strong>En bref.</strong> Motoor est un carnet d’entretien pour vos véhicules. Vos données vous appartiennent et vous pouvez nous en demander une copie à tout moment, quelle que soit la formule. Premium est facturé par Google Play ou l’App Store, et vous pouvez le résilier là-bas quand vous voulez. Les rappels sont indicatifs : vérifiez toujours le plan d’entretien officiel de votre véhicule.</div>
 
 ## Acceptation des présentes conditions
 
@@ -29,11 +29,11 @@ Vous devez avoir au moins {{ p.min_age }} ans pour utiliser Motoor. Si vous ête
 
 ## Votre compte
 
-Vous vous connectez avec Google, avec Apple sur iOS, ou avec votre e-mail et un mot de passe. Un compte est nécessaire pour enregistrer des véhicules et exporter votre carnet. Protégez votre mot de passe et votre compte Google ou Apple : toute personne qui peut s’y connecter peut ouvrir votre carnet. Prévenez-nous à [{{ dev.email }}](mailto:{{ dev.email }}) si vous pensez que quelqu’un d’autre a utilisé votre compte.
+Vous vous connectez avec Google, avec Apple sur iOS, ou avec votre e-mail et un mot de passe. Un compte est nécessaire pour enregistrer des véhicules. Protégez votre mot de passe et votre compte Google ou Apple : toute personne qui peut s’y connecter peut ouvrir votre carnet. Prévenez-nous à [{{ dev.email }}](mailto:{{ dev.email }}) si vous pensez que quelqu’un d’autre a utilisé votre compte.
 
 ## Free et Premium
 
-**Free** vous offre un carnet complet pour un véhicule actif : carburant et recharge, entretiens, dépenses, rappels, historique et export.
+**Free** vous offre un carnet complet pour un véhicule actif : carburant et recharge, entretiens, dépenses, rappels et historique.
 
 **Premium** supprime la limite de véhicules et ajoute des fonctions comme la numérisation des tickets, le partage de l’historique d’un véhicule et le transfert d’un véhicule. Il coûte **1,30 US$ par mois** ou **10,80 US$ par an**. Les prix sont fixés en dollars américains ; le store peut les afficher dans votre devise et ajouter les taxes locales.
 
@@ -50,7 +50,7 @@ Si nous modifions le prix, le store vous en informera avant que le nouveau prix 
 
 Tout ce que vous saisissez dans Motoor (véhicules, entrées, photos, tickets et notes) est votre contenu, et il vous appartient. Vous nous accordez une licence limitée pour le stocker, le sauvegarder et le synchroniser, et pour l’afficher à vous et aux personnes avec qui vous choisissez de le partager. Nous ne l’utilisons pour rien d’autre.
 
-Vous pouvez exporter votre carnet en CSV, ou en historique d’entretien PDF avec les tickets joints, à tout moment depuis **Réglages → Export et sauvegarde**, en Free comme en Premium.
+Vous pouvez demander une copie de votre carnet, tickets compris, à tout moment en écrivant à [{{ dev.email }}](mailto:{{ dev.email }}), en Free comme en Premium.
 
 Vous êtes responsable de votre contenu. N’importez rien que vous n’avez pas le droit d’utiliser.
 
@@ -89,7 +89,7 @@ Nous pouvons suspendre ou fermer un compte qui enfreint ces règles. Lorsque c�
 
 Motoor fonctionne hors connexion, et votre carnet reste sur votre téléphone. La connexion au compte, la sauvegarde, la numérisation des tickets, le partage et les transferts nécessitent une connexion et nos serveurs.
 
-Nous faisons en sorte que Motoor fonctionne, mais nous ne pouvons pas promettre qu’il sera toujours disponible ou exempt de défauts. Nous pouvons modifier, ajouter ou arrêter des fonctions. Si nous arrêtons une fonction dont vous dépendez, ou Motoor entièrement, nous vous préviendrons dans l’application lorsque c’est possible, afin que vous ayez le temps d’exporter votre carnet.
+Nous faisons en sorte que Motoor fonctionne, mais nous ne pouvons pas promettre qu’il sera toujours disponible ou exempt de défauts. Nous pouvons modifier, ajouter ou arrêter des fonctions. Si nous arrêtons une fonction dont vous dépendez, ou Motoor entièrement, nous vous préviendrons dans l’application lorsque c’est possible, afin que vous ayez le temps de demander une copie de votre carnet.
 
 ## Supprimer votre compte
 

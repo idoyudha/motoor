@@ -15,7 +15,7 @@ description: "Las reglas para usar Motoor, qué incluye Premium y de qué somos 
 
 <p class="mt-doc__meta">Esta es una traducción. Si difiere de la <a href="{{ '/terms/' | relative_url }}">versión en inglés</a>, prevalece la versión en inglés.</p>
 
-<div class="mt-note"><strong>En resumen.</strong> Motoor es un registro para tus vehículos. Tus registros son tuyos y puedes exportarlos cuando quieras, en cualquier plan. Premium se cobra a través de Google Play o el App Store y puedes cancelarlo allí en cualquier momento. Los recordatorios son una guía: consulta siempre el plan de mantenimiento oficial de tu vehículo.</div>
+<div class="mt-note"><strong>En resumen.</strong> Motoor es un registro para tus vehículos. Tus registros son tuyos y puedes pedirnos una copia cuando quieras, en cualquier plan. Premium se cobra a través de Google Play o el App Store y puedes cancelarlo allí en cualquier momento. Los recordatorios son una guía: consulta siempre el plan de mantenimiento oficial de tu vehículo.</div>
 
 ## Aceptación de estos términos
 
@@ -29,11 +29,11 @@ Debes tener al menos {{ p.min_age }} años para usar Motoor. Si eres menor de ed
 
 ## Tu cuenta
 
-Inicias sesión con Google, con Apple en iOS, o con tu correo electrónico y una contraseña. Necesitas una cuenta para registrar vehículos y exportar tu registro. Protege tu contraseña y tu cuenta de Google o Apple: cualquiera que pueda iniciar sesión con ella puede abrir tu registro. Avísanos en [{{ dev.email }}](mailto:{{ dev.email }}) si crees que otra persona ha usado tu cuenta.
+Inicias sesión con Google, con Apple en iOS, o con tu correo electrónico y una contraseña. Necesitas una cuenta para registrar vehículos. Protege tu contraseña y tu cuenta de Google o Apple: cualquiera que pueda iniciar sesión con ella puede abrir tu registro. Avísanos en [{{ dev.email }}](mailto:{{ dev.email }}) si crees que otra persona ha usado tu cuenta.
 
 ## Free y Premium
 
-**Free** te da un registro completo para un vehículo activo: combustible y carga, mantenimientos, gastos, recordatorios, historial y exportación.
+**Free** te da un registro completo para un vehículo activo: combustible y carga, mantenimientos, gastos, recordatorios e historial.
 
 **Premium** elimina el límite de vehículos y añade funciones como el escaneo de recibos, compartir el historial de un vehículo y transferir un vehículo. Cuesta **US$1,30 al mes** o **US$10,80 al año**. Los precios están fijados en dólares estadounidenses; la tienda puede mostrarlos en tu moneda local y añadir impuestos locales.
 
@@ -50,7 +50,7 @@ Si cambiamos el precio, la tienda te avisará antes de que el nuevo precio se ap
 
 Todo lo que introduces en Motoor (vehículos, entradas, fotos, recibos y notas) es tu contenido y te pertenece. Nos concedes una licencia limitada para almacenarlo, respaldarlo y sincronizarlo, y para mostrártelo a ti y a las personas con quienes decidas compartirlo. No lo usamos para nada más.
 
-Puedes exportar tu registro como CSV, o como historial de mantenimiento en PDF con los recibos adjuntos, en cualquier momento desde **Ajustes → Exportar y respaldar**, en Free y en Premium.
+Puedes pedir una copia de tu registro, recibos incluidos, en cualquier momento escribiendo a [{{ dev.email }}](mailto:{{ dev.email }}), en Free y en Premium.
 
 Eres responsable de tu contenido. No subas nada que no tengas derecho a usar.
 
@@ -89,7 +89,7 @@ Podemos suspender o cerrar una cuenta que incumpla estas reglas. Cuando sea posi
 
 Motoor funciona sin conexión y tu registro se queda en tu teléfono. El inicio de sesión, la copia de seguridad, el escaneo de recibos, compartir y transferir necesitan conexión y nuestros servidores.
 
-Trabajamos para que Motoor siga funcionando, pero no podemos prometer que esté siempre disponible ni libre de fallos. Podemos cambiar, añadir o retirar funciones. Si retiramos una función de la que dependes, o Motoor por completo, avisaremos en la app cuando sea posible, para que tengas tiempo de exportar tu registro.
+Trabajamos para que Motoor siga funcionando, pero no podemos prometer que esté siempre disponible ni libre de fallos. Podemos cambiar, añadir o retirar funciones. Si retiramos una función de la que dependes, o Motoor por completo, avisaremos en la app cuando sea posible, para que tengas tiempo de pedir una copia de tu registro.
 
 ## Eliminar tu cuenta
 

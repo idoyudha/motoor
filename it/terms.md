@@ -15,7 +15,7 @@ description: "Le regole per usare Motoor, cosa include Premium e di cosa siamo e
 
 <p class="mt-doc__meta">Questa è una traduzione. In caso di differenze rispetto alla <a href="{{ '/terms/' | relative_url }}">versione inglese</a>, prevale la versione inglese.</p>
 
-<div class="mt-note"><strong>In breve.</strong> Motoor è un libretto per i tuoi veicoli. I tuoi dati sono tuoi e puoi esportarli in qualsiasi momento, con qualsiasi piano. Premium viene addebitato da Google Play o dall’App Store e puoi annullarlo lì quando vuoi. I promemoria sono indicativi: controlla sempre il piano di manutenzione ufficiale del tuo veicolo.</div>
+<div class="mt-note"><strong>In breve.</strong> Motoor è un libretto per i tuoi veicoli. I tuoi dati sono tuoi e puoi chiederci una copia in qualsiasi momento, con qualsiasi piano. Premium viene addebitato da Google Play o dall’App Store e puoi annullarlo lì quando vuoi. I promemoria sono indicativi: controlla sempre il piano di manutenzione ufficiale del tuo veicolo.</div>
 
 ## Accettazione dei termini
 
@@ -29,11 +29,11 @@ Devi avere almeno {{ p.min_age }} anni per usare Motoor. Se sei minorenne second
 
 ## Il tuo account
 
-Accedi con Google, con Apple su iOS, oppure con la tua email e una password. Serve un account per registrare veicoli ed esportare il tuo libretto. Proteggi la tua password e il tuo account Google o Apple: chiunque riesca ad accedervi può aprire il tuo libretto. Scrivici a [{{ dev.email }}](mailto:{{ dev.email }}) se pensi che qualcun altro abbia usato il tuo account.
+Accedi con Google, con Apple su iOS, oppure con la tua email e una password. Serve un account per registrare veicoli. Proteggi la tua password e il tuo account Google o Apple: chiunque riesca ad accedervi può aprire il tuo libretto. Scrivici a [{{ dev.email }}](mailto:{{ dev.email }}) se pensi che qualcun altro abbia usato il tuo account.
 
 ## Free e Premium
 
-**Free** ti offre un libretto completo per un veicolo attivo: carburante e ricarica, interventi, spese, promemoria, cronologia ed esportazione.
+**Free** ti offre un libretto completo per un veicolo attivo: carburante e ricarica, interventi, spese, promemoria e cronologia.
 
 **Premium** elimina il limite di veicoli e aggiunge funzioni come la scansione delle ricevute, la condivisione della cronologia di un veicolo e il trasferimento di un veicolo. Costa **1,30 US$ al mese** o **10,80 US$ all’anno**. I prezzi sono fissati in dollari statunitensi; lo store può mostrarli nella tua valuta e aggiungere le imposte locali.
 
@@ -50,7 +50,7 @@ Se cambiamo il prezzo, lo store ti avviserà prima che il nuovo prezzo si applic
 
 Tutto ciò che inserisci in Motoor (veicoli, registrazioni, foto, ricevute e note) è un tuo contenuto e ti appartiene. Ci concedi una licenza limitata per archiviarlo, salvarlo in backup e sincronizzarlo, e per mostrarlo a te e alle persone con cui scegli di condividerlo. Non lo usiamo per nient’altro.
 
-Puoi esportare il tuo libretto in CSV, o come storico degli interventi in PDF con le ricevute allegate, in qualsiasi momento da **Impostazioni → Esportazione e backup**, sia con Free sia con Premium.
+Puoi chiedere una copia del tuo libretto, ricevute incluse, in qualsiasi momento scrivendo a [{{ dev.email }}](mailto:{{ dev.email }}), sia con Free sia con Premium.
 
 Sei responsabile dei tuoi contenuti. Non caricare nulla che non hai il diritto di usare.
 
@@ -89,7 +89,7 @@ Possiamo sospendere o chiudere un account che viola queste regole. Quando possib
 
 Motoor funziona offline e il tuo libretto resta sul telefono. Accesso, backup, scansione delle ricevute, condivisione e trasferimenti richiedono una connessione e i nostri server.
 
-Ci impegniamo a mantenere Motoor in funzione, ma non possiamo garantire che sia sempre disponibile o privo di difetti. Possiamo modificare, aggiungere o interrompere funzioni. Se interrompiamo una funzione su cui fai affidamento, o Motoor del tutto, lo comunicheremo nell’app quando possibile, così avrai tempo di esportare il tuo libretto.
+Ci impegniamo a mantenere Motoor in funzione, ma non possiamo garantire che sia sempre disponibile o privo di difetti. Possiamo modificare, aggiungere o interrompere funzioni. Se interrompiamo una funzione su cui fai affidamento, o Motoor del tutto, lo comunicheremo nell’app quando possibile, così avrai tempo di richiedere una copia del tuo libretto.
 
 ## Eliminare l’account
 

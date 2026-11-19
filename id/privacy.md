@@ -132,7 +132,7 @@ Kami menggunakan informasi Anda hanya untuk:
 
 Berdasarkan Undang-Undang Pelindungan Data Pribadi Indonesia (UU No. 27 Tahun 2022) dan undang-undang serupa di tempat Anda tinggal, Anda berhak mengakses data pribadi Anda, memperbaikinya, meminta penghapusannya, dan menarik persetujuan. Di Motoor:
 
-- **Akses dan salin:** ekspor buku catatan Anda sebagai CSV, atau sebagai riwayat servis PDF dengan struk terlampir, dari **Pengaturan → Ekspor dan cadangan**.
+- **Akses dan salin:** kirim email ke [{{ dev.email }}](mailto:{{ dev.email }}) dari alamat yang Anda gunakan untuk masuk, dan kami akan mengirimkan salinan buku catatan Anda, termasuk struknya.
 - **Perbaiki:** edit kendaraan, catatan, atau pengingat mana pun di aplikasi, dan nama Anda di **Pengaturan → Profil**.
 - **Hapus:** hapus catatan satu per satu di aplikasi, atau hapus seluruh akun Anda (lihat di bawah).
 

@@ -21,7 +21,7 @@ Motoor hält die Tank-, Wartungs- und Kostendaten Ihrer Autos, Motorräder, Fahr
 
 ## Woran wir glauben
 
-**Ihre Daten werden nie als Geisel genommen.** Erfassen, Verlauf und Export sind in Free vollständig. Ihr Fahrtenbuch gehört Ihnen, und Sie können es jederzeit mitnehmen.
+**Ihre Daten werden nie als Geisel genommen.** Erfassen und Verlauf sind in Free vollständig. Ihr Fahrtenbuch gehört Ihnen: Fragen Sie uns, und wir senden Ihnen jederzeit eine Kopie.
 
 **Nichts entsteht ohne Ihre Bestätigung.** Motoor schlägt vor, Sie entscheiden. Ein vorgeschlagener Plan oder ein gescannter Beleg wird erst gespeichert, wenn Sie ihn bestätigen.
 

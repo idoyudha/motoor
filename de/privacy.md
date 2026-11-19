@@ -132,7 +132,7 @@ Wir verwenden Ihre Daten ausschließlich, um:
 
 Nach dem indonesischen Gesetz zum Schutz personenbezogener Daten (Gesetz Nr. 27 von 2022) und vergleichbaren Gesetzen an Ihrem Wohnort haben Sie das Recht, auf Ihre personenbezogenen Daten zuzugreifen, sie zu berichtigen, sie löschen zu lassen und Ihre Einwilligung zu widerrufen. In Motoor:
 
-- **Zugriff und Kopie:** Exportieren Sie Ihr Logbuch als CSV oder als PDF-Serviceheft mit angehängten Belegen unter **Einstellungen → Export und Sicherung**.
+- **Zugriff und Kopie:** Schreiben Sie uns von der Adresse, mit der Sie sich anmelden, an [{{ dev.email }}](mailto:{{ dev.email }}), und wir senden Ihnen eine Kopie Ihres Fahrtenbuchs, einschließlich der Belege.
 - **Berichtigen:** Bearbeiten Sie jedes Fahrzeug, jeden Eintrag und jede Erinnerung in der App sowie Ihren Namen unter **Einstellungen → Profil**.
 - **Löschen:** Löschen Sie einzelne Einträge in der App oder Ihr gesamtes Konto (siehe unten).
 

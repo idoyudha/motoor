@@ -132,7 +132,7 @@ Usamos suas informações apenas para:
 
 De acordo com a Lei de Proteção de Dados Pessoais da Indonésia (Lei nº 27 de 2022) e leis semelhantes onde você mora, você tem o direito de acessar seus dados pessoais, corrigi-los, solicitar sua exclusão e retirar o consentimento. No Motoor:
 
-- **Acessar e copiar:** exporte seu registro em CSV, ou como histórico de manutenção em PDF com os comprovantes anexados, em **Configurações → Exportar e backup**.
+- **Acessar e copiar:** envie um e-mail para [{{ dev.email }}](mailto:{{ dev.email }}) a partir do endereço com que você entra, e enviaremos uma cópia do seu registro, com os comprovantes incluídos.
 - **Corrigir:** edite qualquer veículo, registro ou lembrete no app, e seu nome em **Configurações → Perfil**.
 - **Excluir:** exclua registros individuais no app, ou exclua toda a sua conta (veja abaixo).
 

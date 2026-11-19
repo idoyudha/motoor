@@ -21,7 +21,7 @@ Motoor guarda en un solo lugar los registros de combustible, mantenimiento y gas
 
 ## En qué creemos
 
-**Tus registros nunca quedan secuestrados.** Registrar, el historial y la exportación están completos en Free. Tu registro es tuyo y puedes llevártelo cuando quieras.
+**Tus registros nunca quedan secuestrados.** Registrar y el historial están completos en Free. Tu registro es tuyo: pídenoslo y te enviaremos una copia cuando quieras.
 
 **Nada se crea sin tu confirmación.** Motoor sugiere y tú decides. Un plan propuesto o un recibo escaneado solo se guarda cuando lo confirmas.
 

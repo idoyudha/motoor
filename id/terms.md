@@ -15,7 +15,7 @@ description: "Aturan penggunaan Motoor, apa saja yang termasuk dalam Premium, se
 
 <p class="mt-doc__meta">Ini adalah terjemahan. Jika ada perbedaan dengan <a href="{{ '/terms/' | relative_url }}">versi bahasa Inggris</a>, yang berlaku adalah versi bahasa Inggris.</p>
 
-<div class="mt-note"><strong>Versi singkatnya.</strong> Motoor adalah buku catatan untuk kendaraan Anda. Catatan Anda adalah milik Anda dan dapat diekspor kapan saja, di paket apa pun. Premium ditagih oleh Google Play atau App Store, dan Anda dapat membatalkannya di sana kapan pun. Pengingat hanyalah panduan: selalu periksa jadwal servis resmi kendaraan Anda.</div>
+<div class="mt-note"><strong>Versi singkatnya.</strong> Motoor adalah buku catatan untuk kendaraan Anda. Catatan Anda adalah milik Anda dan Anda dapat meminta salinannya kepada kami kapan saja, di paket apa pun. Premium ditagih oleh Google Play atau App Store, dan Anda dapat membatalkannya di sana kapan pun. Pengingat hanyalah panduan: selalu periksa jadwal servis resmi kendaraan Anda.</div>
 
 ## Menyetujui syarat ini
 
@@ -29,11 +29,11 @@ Anda harus berusia minimal {{ p.min_age }} tahun untuk menggunakan Motoor. Jika 
 
 ## Akun Anda
 
-Anda masuk dengan Google, dengan Apple di iOS, atau dengan email dan kata sandi. Akun diperlukan untuk mendaftarkan kendaraan dan mengekspor buku catatan Anda. Jaga keamanan kata sandi serta akun Google atau Apple Anda: siapa pun yang dapat masuk dengannya dapat membuka buku catatan Anda. Beri tahu kami di [{{ dev.email }}](mailto:{{ dev.email }}) jika Anda menduga orang lain telah menggunakan akun Anda.
+Anda masuk dengan Google, dengan Apple di iOS, atau dengan email dan kata sandi. Akun diperlukan untuk mendaftarkan kendaraan. Jaga keamanan kata sandi serta akun Google atau Apple Anda: siapa pun yang dapat masuk dengannya dapat membuka buku catatan Anda. Beri tahu kami di [{{ dev.email }}](mailto:{{ dev.email }}) jika Anda menduga orang lain telah menggunakan akun Anda.
 
 ## Free dan Premium
 
-**Free** memberi Anda buku catatan lengkap untuk satu kendaraan aktif: bahan bakar dan pengisian daya, servis, biaya, pengingat, riwayat, dan ekspor.
+**Free** memberi Anda buku catatan lengkap untuk satu kendaraan aktif: bahan bakar dan pengisian daya, servis, biaya, pengingat, dan riwayat.
 
 **Premium** menghapus batas jumlah kendaraan dan menambahkan fitur seperti pindai struk, berbagi riwayat kendaraan, dan memindahkan kendaraan. Harganya **US$1,30 per bulan** atau **US$10,80 per tahun**. Harga ditetapkan dalam dolar AS; toko dapat menampilkannya dalam mata uang lokal dan menambahkan pajak setempat.
 
@@ -50,7 +50,7 @@ Jika kami mengubah harga, toko akan memberi tahu Anda sebelum harga baru berlaku
 
 Semua yang Anda masukkan ke Motoor (kendaraan, catatan, foto, struk, dan catatan lainnya) adalah konten Anda, dan Anda pemiliknya. Anda memberi kami lisensi terbatas untuk menyimpan, mencadangkan, dan menyinkronkan konten Anda, serta menampilkannya kepada Anda dan kepada orang yang Anda pilih untuk berbagi. Kami tidak menggunakannya untuk hal lain.
 
-Anda dapat mengekspor buku catatan sebagai CSV, atau sebagai riwayat servis PDF dengan struk terlampir, kapan saja dari **Pengaturan → Ekspor dan cadangan**, di paket Free maupun Premium.
+Anda dapat meminta salinan buku catatan Anda, termasuk struknya, kapan saja dengan mengirim email ke [{{ dev.email }}](mailto:{{ dev.email }}), di paket Free maupun Premium.
 
 Anda bertanggung jawab atas konten Anda. Jangan mengunggah apa pun yang tidak berhak Anda gunakan.
 
@@ -89,7 +89,7 @@ Kami dapat menangguhkan atau menutup akun yang melanggar aturan ini. Jika memung
 
 Motoor berfungsi tanpa koneksi, dan buku catatan Anda tetap ada di ponsel. Masuk, pencadangan, pindai struk, berbagi, dan pemindahan memerlukan koneksi dan server kami.
 
-Kami berusaha menjaga Motoor tetap berjalan, tetapi tidak dapat menjamin aplikasi ini selalu tersedia atau bebas dari gangguan. Kami dapat mengubah, menambah, atau menghentikan fitur. Jika kami menghentikan fitur yang Anda andalkan, atau menghentikan Motoor sepenuhnya, kami akan memberi pemberitahuan di aplikasi jika memungkinkan, agar Anda sempat mengekspor buku catatan.
+Kami berusaha menjaga Motoor tetap berjalan, tetapi tidak dapat menjamin aplikasi ini selalu tersedia atau bebas dari gangguan. Kami dapat mengubah, menambah, atau menghentikan fitur. Jika kami menghentikan fitur yang Anda andalkan, atau menghentikan Motoor sepenuhnya, kami akan memberi pemberitahuan di aplikasi jika memungkinkan, agar Anda sempat meminta salinan buku catatan.
 
 ## Menghapus akun Anda
 

@@ -15,7 +15,7 @@ description: "Các quy tắc sử dụng Motoor, những gì có trong Premium, 
 
 <p class="mt-doc__meta">Đây là bản dịch. Nếu có khác biệt so với <a href="{{ '/terms/' | relative_url }}">bản tiếng Anh</a>, bản tiếng Anh sẽ được áp dụng.</p>
 
-<div class="mt-note"><strong>Tóm tắt.</strong> Motoor là sổ ghi chép cho các phương tiện của bạn. Dữ liệu của bạn thuộc về bạn và bạn có thể xuất ra bất cứ lúc nào, ở bất kỳ gói nào. Premium được thanh toán qua Google Play hoặc App Store, và bạn có thể hủy ở đó bất cứ khi nào. Lời nhắc chỉ mang tính hướng dẫn: hãy luôn kiểm tra lịch bảo dưỡng chính thức của xe.</div>
+<div class="mt-note"><strong>Tóm tắt.</strong> Motoor là sổ ghi chép cho các phương tiện của bạn. Dữ liệu của bạn thuộc về bạn và bạn có thể yêu cầu chúng tôi gửi bản sao bất cứ lúc nào, ở bất kỳ gói nào. Premium được thanh toán qua Google Play hoặc App Store, và bạn có thể hủy ở đó bất cứ khi nào. Lời nhắc chỉ mang tính hướng dẫn: hãy luôn kiểm tra lịch bảo dưỡng chính thức của xe.</div>
 
 ## Đồng ý với các điều khoản này
 
@@ -29,11 +29,11 @@ Bạn phải từ {{ p.min_age }} tuổi trở lên để sử dụng Motoor. N�
 
 ## Tài khoản của bạn
 
-Bạn đăng nhập bằng Google, bằng Apple trên iOS, hoặc bằng email và mật khẩu. Cần có tài khoản để đăng ký phương tiện và xuất sổ ghi chép. Hãy giữ an toàn mật khẩu và tài khoản Google hoặc Apple của bạn: bất kỳ ai đăng nhập được bằng tài khoản đó đều có thể mở sổ của bạn. Hãy báo cho chúng tôi qua [{{ dev.email }}](mailto:{{ dev.email }}) nếu bạn nghĩ người khác đã dùng tài khoản của bạn.
+Bạn đăng nhập bằng Google, bằng Apple trên iOS, hoặc bằng email và mật khẩu. Cần có tài khoản để đăng ký phương tiện. Hãy giữ an toàn mật khẩu và tài khoản Google hoặc Apple của bạn: bất kỳ ai đăng nhập được bằng tài khoản đó đều có thể mở sổ của bạn. Hãy báo cho chúng tôi qua [{{ dev.email }}](mailto:{{ dev.email }}) nếu bạn nghĩ người khác đã dùng tài khoản của bạn.
 
 ## Free và Premium
 
-**Free** cung cấp sổ ghi chép đầy đủ cho một phương tiện đang hoạt động: nhiên liệu và sạc, bảo dưỡng, chi phí, lời nhắc, lịch sử và xuất dữ liệu.
+**Free** cung cấp sổ ghi chép đầy đủ cho một phương tiện đang hoạt động: nhiên liệu và sạc, bảo dưỡng, chi phí, lời nhắc và lịch sử.
 
 **Premium** bỏ giới hạn số phương tiện và thêm các tính năng như quét hóa đơn, chia sẻ lịch sử xe và chuyển nhượng xe. Giá **1,30 US$ mỗi tháng** hoặc **10,80 US$ mỗi năm**. Giá được cố định bằng đô la Mỹ; cửa hàng có thể hiển thị bằng đơn vị tiền tệ địa phương và cộng thêm thuế địa phương.
 
@@ -50,7 +50,7 @@ Nếu chúng tôi thay đổi giá, cửa hàng sẽ thông báo cho bạn trư�
 
 Mọi thứ bạn nhập vào Motoor (phương tiện, mục ghi, ảnh, hóa đơn và ghi chú) là nội dung của bạn và thuộc về bạn. Bạn cấp cho chúng tôi một giấy phép giới hạn để lưu trữ, sao lưu, đồng bộ nội dung đó và hiển thị cho bạn cũng như những người bạn chọn chia sẻ. Chúng tôi không dùng nó cho việc gì khác.
 
-Bạn có thể xuất sổ ghi chép dưới dạng CSV, hoặc lịch sử bảo dưỡng PDF kèm hóa đơn, bất cứ lúc nào từ **Cài đặt → Xuất và sao lưu**, ở cả Free và Premium.
+Bạn có thể yêu cầu một bản sao sổ ghi chép, kèm cả hóa đơn, bất cứ lúc nào bằng cách gửi email đến [{{ dev.email }}](mailto:{{ dev.email }}), ở cả Free và Premium.
 
 Bạn chịu trách nhiệm về nội dung của mình. Đừng tải lên bất cứ thứ gì bạn không có quyền sử dụng.
 
@@ -89,7 +89,7 @@ Chúng tôi có thể tạm khóa hoặc đóng tài khoản vi phạm các quy 
 
 Motoor hoạt động ngoại tuyến, và sổ ghi chép nằm trên điện thoại của bạn. Đăng nhập, sao lưu, quét hóa đơn, chia sẻ và chuyển nhượng cần kết nối và máy chủ của chúng tôi.
 
-Chúng tôi cố gắng duy trì Motoor hoạt động, nhưng không thể hứa rằng nó luôn sẵn sàng hoặc không có lỗi. Chúng tôi có thể thay đổi, thêm hoặc ngừng các tính năng. Nếu ngừng một tính năng bạn đang dựa vào, hoặc ngừng hẳn Motoor, chúng tôi sẽ thông báo trong ứng dụng khi có thể, để bạn có thời gian xuất sổ ghi chép.
+Chúng tôi cố gắng duy trì Motoor hoạt động, nhưng không thể hứa rằng nó luôn sẵn sàng hoặc không có lỗi. Chúng tôi có thể thay đổi, thêm hoặc ngừng các tính năng. Nếu ngừng một tính năng bạn đang dựa vào, hoặc ngừng hẳn Motoor, chúng tôi sẽ thông báo trong ứng dụng khi có thể, để bạn có thời gian yêu cầu bản sao sổ ghi chép.
 
 ## Xóa tài khoản
 

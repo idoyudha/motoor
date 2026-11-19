@@ -16,7 +16,7 @@ lede: The rules for using Motoor, what Premium includes, and what we are and are
   store listings. This is a starting point, not legal advice.
 {% endcomment %}
 
-<div class="mt-note"><strong>The short version.</strong> Motoor is a logbook for your vehicles. Your records belong to you and you can export them at any time, on any plan. Premium is billed by Google Play or the App Store and you can cancel it there whenever you like. Reminders are a guide: always check your vehicle’s official service schedule.</div>
+<div class="mt-note"><strong>The short version.</strong> Motoor is a logbook for your vehicles. Your records belong to you and you can ask us for a copy of them at any time, on any plan. Premium is billed by Google Play or the App Store and you can cancel it there whenever you like. Reminders are a guide: always check your vehicle’s official service schedule.</div>
 
 ## Agreeing to these terms
 
@@ -30,11 +30,11 @@ You must be at least {{ p.min_age }} years old to use Motoor. If you are under t
 
 ## Your account
 
-You sign in with Google, with Apple on iOS, or with your email and a password. An account is needed to register vehicles and to export your logbook. Keep your password and your Google or Apple account safe: anyone who can sign in with it can open your logbook. Tell us at [{{ dev.email }}](mailto:{{ dev.email }}) if you think someone else has used your account.
+You sign in with Google, with Apple on iOS, or with your email and a password. An account is needed to register vehicles. Keep your password and your Google or Apple account safe: anyone who can sign in with it can open your logbook. Tell us at [{{ dev.email }}](mailto:{{ dev.email }}) if you think someone else has used your account.
 
 ## Free and Premium
 
-**Free** gives you a complete logbook for one active vehicle: fuel and charging, services, costs, reminders, history and export.
+**Free** gives you a complete logbook for one active vehicle: fuel and charging, services, costs, reminders and history.
 
 **Premium** removes the vehicle limit and adds features such as receipt scanning, sharing a vehicle’s history and transferring a vehicle. It costs **US$1.30 per month** or **US$10.80 per year**. Prices are fixed in US dollars; the store may show them in your local currency and add local taxes.
 
@@ -51,7 +51,7 @@ If we change the price, the store will tell you before the new price applies to 
 
 Everything you put into Motoor (vehicles, entries, photos, receipts and notes) is your content, and you own it. You give us a limited licence to store, back up and sync your content and to show it to you and to the people you choose to share it with. We use it for nothing else.
 
-You can export your logbook as CSV, or as a PDF service history with receipts attached, at any time from **Settings → Export and backup**, on Free and Premium.
+You can ask for a copy of your logbook, receipts included, at any time by emailing [{{ dev.email }}](mailto:{{ dev.email }}), on Free and Premium.
 
 You are responsible for your content. Don’t upload anything you don’t have the right to use.
 
@@ -90,7 +90,7 @@ We may suspend or close an account that breaks these rules. Where we can, we wil
 
 Motoor works offline, and your logbook stays on your phone. Signing in, backup, receipt scanning, sharing and transfers need a connection and our servers.
 
-We work to keep Motoor running, but we can’t promise it will always be available or free of faults. We may change, add or stop features. If we stop a feature you rely on, or stop Motoor altogether, we will give notice in the app where we can, so you have time to export your logbook.
+We work to keep Motoor running, but we can’t promise it will always be available or free of faults. We may change, add or stop features. If we stop a feature you rely on, or stop Motoor altogether, we will give notice in the app where we can, so you have time to request a copy of your logbook.
 
 ## Deleting your account
 

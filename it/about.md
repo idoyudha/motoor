@@ -21,7 +21,7 @@ Motoor tiene in un unico posto carburante, interventi e spese di auto, moto, bic
 
 ## In cosa crediamo
 
-**I tuoi dati non sono mai in ostaggio.** Registrazione, cronologia ed esportazione sono complete con Free. Il libretto è tuo e puoi portarlo con te quando vuoi.
+**I tuoi dati non sono mai in ostaggio.** Registrazione e cronologia sono complete con Free. Il libretto è tuo: chiedicelo e te ne invieremo una copia quando vuoi.
 
 **Niente viene creato senza la tua conferma.** Motoor suggerisce, tu decidi. Un piano proposto o una ricevuta scansionata vengono salvati solo quando li confermi.
 

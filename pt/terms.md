@@ -15,7 +15,7 @@ description: "As regras para usar o Motoor, o que o Premium inclui e pelo que so
 
 <p class="mt-doc__meta">Esta é uma tradução. Se houver divergência em relação à <a href="{{ '/terms/' | relative_url }}">versão em inglês</a>, prevalece a versão em inglês.</p>
 
-<div class="mt-note"><strong>Resumindo.</strong> O Motoor é um diário de bordo para seus veículos. Seus registros são seus e você pode exportá-los a qualquer momento, em qualquer plano. O Premium é cobrado pelo Google Play ou pela App Store, e você pode cancelá-lo lá quando quiser. Os lembretes são uma orientação: confira sempre o plano de manutenção oficial do seu veículo.</div>
+<div class="mt-note"><strong>Resumindo.</strong> O Motoor é um diário de bordo para seus veículos. Seus registros são seus e você pode nos pedir uma cópia deles a qualquer momento, em qualquer plano. O Premium é cobrado pelo Google Play ou pela App Store, e você pode cancelá-lo lá quando quiser. Os lembretes são uma orientação: confira sempre o plano de manutenção oficial do seu veículo.</div>
 
 ## Aceitação destes termos
 
@@ -29,11 +29,11 @@ Você precisa ter pelo menos {{ p.min_age }} anos para usar o Motoor. Se for men
 
 ## Sua conta
 
-Você entra com o Google, com a Apple no iOS, ou com seu e-mail e uma senha. É preciso ter uma conta para cadastrar veículos e exportar seu diário. Proteja sua senha e sua conta Google ou Apple: quem conseguir entrar com ela pode abrir seu diário. Avise-nos em [{{ dev.email }}](mailto:{{ dev.email }}) se achar que outra pessoa usou sua conta.
+Você entra com o Google, com a Apple no iOS, ou com seu e-mail e uma senha. É preciso ter uma conta para cadastrar veículos. Proteja sua senha e sua conta Google ou Apple: quem conseguir entrar com ela pode abrir seu diário. Avise-nos em [{{ dev.email }}](mailto:{{ dev.email }}) se achar que outra pessoa usou sua conta.
 
 ## Free e Premium
 
-O **Free** oferece um diário completo para um veículo ativo: combustível e recarga, manutenções, custos, lembretes, histórico e exportação.
+O **Free** oferece um diário completo para um veículo ativo: combustível e recarga, manutenções, custos, lembretes e histórico.
 
 O **Premium** remove o limite de veículos e adiciona recursos como leitura de recibos, compartilhamento do histórico de um veículo e transferência de um veículo. Custa **US$ 1,30 por mês** ou **US$ 10,80 por ano**. Os preços são fixados em dólares americanos; a loja pode exibi-los na sua moeda e adicionar impostos locais.
 
@@ -50,7 +50,7 @@ Se mudarmos o preço, a loja avisará você antes que o novo preço se aplique �
 
 Tudo o que você coloca no Motoor (veículos, registros, fotos, recibos e notas) é conteúdo seu e pertence a você. Você nos concede uma licença limitada para armazenar, fazer backup e sincronizar seu conteúdo e para exibi-lo a você e às pessoas com quem você escolher compartilhar. Não o usamos para mais nada.
 
-Você pode exportar seu diário em CSV, ou como histórico de manutenção em PDF com os recibos anexados, a qualquer momento em **Configurações → Exportar e backup**, no Free e no Premium.
+Você pode pedir uma cópia do seu diário, com os recibos incluídos, a qualquer momento enviando um e-mail para [{{ dev.email }}](mailto:{{ dev.email }}), no Free e no Premium.
 
 Você é responsável pelo seu conteúdo. Não envie nada que você não tenha direito de usar.
 
@@ -89,7 +89,7 @@ Podemos suspender ou encerrar uma conta que viole essas regras. Quando possível
 
 O Motoor funciona offline, e seu diário fica no seu celular. Entrar na conta, backup, leitura de recibos, compartilhamento e transferências precisam de conexão e de nossos servidores.
 
-Trabalhamos para manter o Motoor funcionando, mas não podemos prometer que ele estará sempre disponível ou livre de falhas. Podemos alterar, adicionar ou descontinuar recursos. Se descontinuarmos um recurso de que você depende, ou o Motoor inteiro, avisaremos no app quando possível, para que você tenha tempo de exportar seu diário.
+Trabalhamos para manter o Motoor funcionando, mas não podemos prometer que ele estará sempre disponível ou livre de falhas. Podemos alterar, adicionar ou descontinuar recursos. Se descontinuarmos um recurso de que você depende, ou o Motoor inteiro, avisaremos no app quando possível, para que você tenha tempo de solicitar uma cópia do seu diário.
 
 ## Excluir sua conta
 

@@ -15,7 +15,7 @@ description: "Motoor’u kullanma kuralları, Premium’un neleri kapsadığı v
 
 <p class="mt-doc__meta">Bu bir çeviridir. <a href="{{ '/terms/' | relative_url }}">İngilizce sürümden</a> farklı olması durumunda İngilizce sürüm geçerlidir.</p>
 
-<div class="mt-note"><strong>Kısaca.</strong> Motoor, araçlarınız için bir kayıt defteridir. Kayıtlarınız size aittir ve hangi planda olursanız olun onları istediğiniz zaman dışa aktarabilirsiniz. Premium, Google Play veya App Store üzerinden faturalandırılır ve dilediğiniz zaman oradan iptal edebilirsiniz. Hatırlatıcılar yol göstericidir: aracınızın resmi bakım planını her zaman kontrol edin.</div>
+<div class="mt-note"><strong>Kısaca.</strong> Motoor, araçlarınız için bir kayıt defteridir. Kayıtlarınız size aittir ve hangi planda olursanız olun istediğiniz zaman bizden bir kopyasını isteyebilirsiniz. Premium, Google Play veya App Store üzerinden faturalandırılır ve dilediğiniz zaman oradan iptal edebilirsiniz. Hatırlatıcılar yol göstericidir: aracınızın resmi bakım planını her zaman kontrol edin.</div>
 
 ## Bu şartları kabul etmek
 
@@ -29,11 +29,11 @@ Motoor’u kullanmak için en az {{ p.min_age }} yaşında olmalısınız. Yaşa
 
 ## Hesabınız
 
-Google ile, iOS’ta Apple ile ya da e-postanız ve bir şifreyle giriş yaparsınız. Araç kaydetmek ve kayıt defterinizi dışa aktarmak için bir hesap gerekir. Şifrenizi ve Google veya Apple hesabınızı güvende tutun: bu hesapla giriş yapabilen herkes kayıt defterinizi açabilir. Başka birinin hesabınızı kullandığını düşünüyorsanız [{{ dev.email }}](mailto:{{ dev.email }}) adresinden bize bildirin.
+Google ile, iOS’ta Apple ile ya da e-postanız ve bir şifreyle giriş yaparsınız. Araç kaydetmek için bir hesap gerekir. Şifrenizi ve Google veya Apple hesabınızı güvende tutun: bu hesapla giriş yapabilen herkes kayıt defterinizi açabilir. Başka birinin hesabınızı kullandığını düşünüyorsanız [{{ dev.email }}](mailto:{{ dev.email }}) adresinden bize bildirin.
 
 ## Free ve Premium
 
-**Free**, tek bir aktif araç için eksiksiz bir kayıt defteri sunar: yakıt ve şarj, bakımlar, masraflar, hatırlatıcılar, geçmiş ve dışa aktarma.
+**Free**, tek bir aktif araç için eksiksiz bir kayıt defteri sunar: yakıt ve şarj, bakımlar, masraflar, hatırlatıcılar ve geçmiş.
 
 **Premium**, araç sınırını kaldırır ve fiş tarama, araç geçmişini paylaşma ve araç devretme gibi özellikler ekler. Fiyatı **aylık 1,30 ABD doları** veya **yıllık 10,80 ABD doları**dır. Fiyatlar ABD doları olarak sabittir; mağaza bunları yerel para biriminizde gösterebilir ve yerel vergileri ekleyebilir.
 
@@ -50,7 +50,7 @@ Fiyatı değiştirirsek, yeni fiyat aboneliğinize uygulanmadan önce mağaza si
 
 Motoor’a girdiğiniz her şey (araçlar, kayıtlar, fotoğraflar, fişler ve notlar) sizin içeriğinizdir ve size aittir. Bize yalnızca içeriğinizi saklamak, yedeklemek, eşitlemek ve size ve paylaşmayı seçtiğiniz kişilere göstermek için sınırlı bir lisans verirsiniz. Onu başka hiçbir şey için kullanmayız.
 
-Kayıt defterinizi istediğiniz zaman **Ayarlar → Dışa aktarma ve yedekleme** bölümünden CSV olarak veya fişleri ekli PDF bakım geçmişi olarak dışa aktarabilirsiniz; hem Free hem Premium’da.
+[{{ dev.email }}](mailto:{{ dev.email }}) adresine e-posta göndererek kayıt defterinizin fişler dahil bir kopyasını istediğiniz zaman isteyebilirsiniz; hem Free hem Premium’da.
 
 İçeriğinizden siz sorumlusunuz. Kullanma hakkınız olmayan hiçbir şeyi yüklemeyin.
 
@@ -89,7 +89,7 @@ Bu kuralları ihlal eden bir hesabı askıya alabilir veya kapatabiliriz. Mümk�
 
 Motoor çevrimdışı çalışır ve kayıt defteriniz telefonunuzda kalır. Giriş, yedekleme, fiş tarama, paylaşma ve devretme için bağlantı ve sunucularımız gerekir.
 
-Motoor’u çalışır durumda tutmak için çaba gösteririz, ancak her zaman erişilebilir veya hatasız olacağını garanti edemeyiz. Özellikleri değiştirebilir, ekleyebilir veya kaldırabiliriz. Güvendiğiniz bir özelliği ya da Motoor’u tamamen kaldırırsak, kayıt defterinizi dışa aktarmaya vaktiniz olması için mümkün olduğunda uygulama içinde önceden bildiririz.
+Motoor’u çalışır durumda tutmak için çaba gösteririz, ancak her zaman erişilebilir veya hatasız olacağını garanti edemeyiz. Özellikleri değiştirebilir, ekleyebilir veya kaldırabiliriz. Güvendiğiniz bir özelliği ya da Motoor’u tamamen kaldırırsak, kayıt defterinizin bir kopyasını istemeye vaktiniz olması için mümkün olduğunda uygulama içinde önceden bildiririz.
 
 ## Hesabınızı silmek
 

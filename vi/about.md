@@ -21,7 +21,7 @@ Motoor lưu hồ sơ nhiên liệu, bảo dưỡng và chi phí cho ô tô, xe m
 
 ## Điều chúng tôi tin
 
-**Dữ liệu của bạn không bao giờ bị giữ làm con tin.** Ghi chép, lịch sử và xuất dữ liệu đều đầy đủ ở gói Free. Sổ ghi chép là của bạn, và bạn có thể mang nó đi bất cứ lúc nào.
+**Dữ liệu của bạn không bao giờ bị giữ làm con tin.** Ghi chép và lịch sử đều đầy đủ ở gói Free. Sổ ghi chép là của bạn: chỉ cần yêu cầu, chúng tôi sẽ gửi bạn một bản sao bất cứ lúc nào.
 
 **Không có gì được tạo ra khi chưa có xác nhận của bạn.** Motoor gợi ý, bạn quyết định. Lịch được đề xuất hay hóa đơn đã quét chỉ được lưu khi bạn xác nhận.
 

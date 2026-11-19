@@ -21,7 +21,7 @@ O Motoor reúne num só lugar os registros de combustível, manutenção e custo
 
 ## No que acreditamos
 
-**Seus registros nunca ficam reféns.** Registros, histórico e exportação são completos no Free. Seu diário é seu, e você pode levá-lo quando quiser.
+**Seus registros nunca ficam reféns.** Registros e histórico são completos no Free. Seu diário é seu: peça e enviaremos uma cópia a qualquer momento.
 
 **Nada é criado sem a sua confirmação.** O Motoor sugere, você decide. Um plano proposto ou um recibo lido só é salvo quando você confirma.
 

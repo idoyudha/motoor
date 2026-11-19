@@ -132,7 +132,7 @@ Nous utilisons vos informations uniquement pour :
 
 En vertu de la loi indonésienne sur la protection des données personnelles (loi n° 27 de 2022) et des lois similaires de votre pays de résidence, vous avez le droit d’accéder à vos données personnelles, de les rectifier, de les faire supprimer et de retirer votre consentement. Dans Motoor :
 
-- **Accès et copie :** exportez votre carnet en CSV, ou sous forme d’historique d’entretien en PDF avec les tickets joints, depuis **Réglages → Export et sauvegarde**.
+- **Accès et copie :** écrivez-nous à [{{ dev.email }}](mailto:{{ dev.email }}) depuis l’adresse avec laquelle vous vous connectez, et nous vous enverrons une copie de votre carnet, tickets compris.
 - **Rectification :** modifiez n’importe quel véhicule, entrée ou rappel dans l’application, et votre nom dans **Réglages → Profil**.
 - **Suppression :** supprimez des entrées individuelles dans l’application, ou supprimez tout votre compte (voir ci-dessous).
 

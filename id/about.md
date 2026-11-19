@@ -21,7 +21,7 @@ Motoor menyimpan catatan bahan bakar, servis, dan biaya untuk mobil, sepeda moto
 
 ## Yang kami yakini
 
-**Catatan Anda tidak pernah disandera.** Pencatatan, riwayat, dan ekspor tersedia lengkap di paket Free. Buku catatan Anda adalah milik Anda, dan dapat Anda bawa kapan saja.
+**Catatan Anda tidak pernah disandera.** Pencatatan dan riwayat tersedia lengkap di paket Free. Buku catatan Anda adalah milik Anda: minta kepada kami, dan kami akan mengirimkan salinannya kapan saja.
 
 **Tidak ada yang dibuat tanpa konfirmasi Anda.** Motoor memberi saran, Anda yang memutuskan. Jadwal yang diusulkan atau struk yang dipindai hanya disimpan setelah Anda mengonfirmasinya.
 

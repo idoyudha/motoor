@@ -132,7 +132,7 @@ Usiamo le tue informazioni solo per:
 
 In base alla legge indonesiana sulla protezione dei dati personali (Legge n. 27 del 2022) e a leggi analoghe del paese in cui vivi, hai il diritto di accedere ai tuoi dati personali, correggerli, ottenerne la cancellazione e revocare il consenso. In Motoor:
 
-- **Accesso e copia:** esporta il tuo libretto in CSV, oppure come storico degli interventi in PDF con gli scontrini allegati, da **Impostazioni → Esportazione e backup**.
+- **Accesso e copia:** scrivici a [{{ dev.email }}](mailto:{{ dev.email }}) dall’indirizzo con cui accedi e ti invieremo una copia del tuo libretto, scontrini inclusi.
 - **Rettifica:** modifica qualsiasi veicolo, voce o promemoria nell’app, e il tuo nome in **Impostazioni → Profilo**.
 - **Cancellazione:** elimina singole voci nell’app, oppure elimina l’intero account (vedi sotto).
 

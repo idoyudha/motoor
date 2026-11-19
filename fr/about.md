@@ -21,7 +21,7 @@ Motoor réunit au même endroit le carburant, les entretiens et les dépenses de
 
 ## Nos principes
 
-**Vos données ne sont jamais prises en otage.** La saisie, l’historique et l’export sont complets en Free. Votre carnet vous appartient et vous pouvez l’emporter quand vous voulez.
+**Vos données ne sont jamais prises en otage.** La saisie et l’historique sont complets en Free. Votre carnet vous appartient : demandez-le-nous et nous vous en enverrons une copie à tout moment.
 
 **Rien n’est créé sans votre confirmation.** Motoor suggère, vous décidez. Un plan proposé ou un ticket numérisé n’est enregistré que lorsque vous le confirmez.
 

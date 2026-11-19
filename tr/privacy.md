@@ -132,7 +132,7 @@ Bilgilerinizi yalnızca şu amaçlarla kullanırız:
 
 Endonezya Kişisel Verilerin Korunması Kanunu (2022 tarihli ve 27 sayılı Kanun) ve yaşadığınız yerdeki benzer yasalar kapsamında kişisel verilerinize erişme, onları düzeltme, sildirme ve onayınızı geri çekme hakkına sahipsiniz. Motoor’da:
 
-- **Erişim ve kopya:** **Ayarlar → Dışa aktarma ve yedekleme** bölümünden bakım defterinizi CSV olarak veya fişlerin eklendiği bir PDF bakım geçmişi olarak dışa aktarın.
+- **Erişim ve kopya:** giriş yaptığınız e-posta adresinden [{{ dev.email }}](mailto:{{ dev.email }}) adresine yazın; size fişler dahil bakım defterinizin bir kopyasını gönderelim.
 - **Düzeltme:** Uygulamada herhangi bir aracı, kaydı veya hatırlatıcıyı, **Ayarlar → Profil** bölümünde de adınızı düzenleyin.
 - **Silme:** Uygulamada tek tek kayıtları silin veya hesabınızın tamamını silin (aşağıya bakın).
 

@@ -19,7 +19,7 @@ Motoor keeps the fuel, service and cost records for your cars, motorcycles, bicy
 
 ## What we believe
 
-**The record is never held hostage.** Logging, history and export are complete on Free. Your logbook is yours, and you can take it with you at any time.
+**The record is never held hostage.** Logging and history are complete on Free. Your logbook is yours: ask us and we’ll send you a copy at any time.
 
 **Nothing is created without your confirmation.** Motoor suggests, you decide. A proposed schedule or a scanned receipt is saved only when you confirm it.
 
