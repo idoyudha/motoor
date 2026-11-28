@@ -4,7 +4,7 @@ title: Şartlar ve Koşullar
 permalink: /tr/terms/
 ref: /terms/
 lang: tr
-updated: 2026-10-30
+updated: 2026-11-28
 lede: "Motoor’u kullanma kuralları, Premium’un neleri kapsadığı ve nelerden sorumlu olup olmadığımız."
 description: "Motoor’u kullanma kuralları, Premium’un neleri kapsadığı ve nelerden sorumlu olup olmadığımız."
 ---
@@ -33,9 +33,9 @@ Google ile, iOS’ta Apple ile ya da e-postanız ve bir şifreyle giriş yapars�
 
 ## Free ve Premium
 
-**Free**, tek bir aktif araç için eksiksiz bir kayıt defteri sunar: yakıt ve şarj, bakımlar, masraflar, hatırlatıcılar ve geçmiş.
+**Free**, tek bir aktif araç için eksiksiz bir kayıt defteri sunar: yakıt ve şarj, bakımlar, masraflar, bakım ve yenileme hatırlatıcıları ve geçmiş.
 
-**Premium**, araç sınırını kaldırır ve fiş tarama, araç geçmişini paylaşma ve araç devretme gibi özellikler ekler. Fiyatı **aylık 1,30 ABD doları** veya **yıllık 10,80 ABD doları**dır. Fiyatlar ABD doları olarak sabittir; mağaza bunları yerel para biriminizde gösterebilir ve yerel vergileri ekleyebilir.
+**Premium**, araç sınırını kaldırır ve kendi bakım ve diğer hatırlatıcılarınız, fiş tarama, araç geçmişini paylaşma ve araç devretme gibi özellikler ekler. Fiyatı **aylık 1,30 ABD doları** veya **yıllık 10,80 ABD doları**dır. Fiyatlar ABD doları olarak sabittir; mağaza bunları yerel para biriminizde gösterebilir ve yerel vergileri ekleyebilir.
 
 **Dosya sınırları.** Free araç başına 1 fotoğraf ve 1 belge, kayıt başına 1 ek sunar. Premium araç başına 10 fotoğraf ve 10 belge, kayıt başına 5 ek sunar. Her dosya en fazla 10 MB olabilir.
 
@@ -72,6 +72,8 @@ Fiş tarama Premium’a dahildir. Motoor bir fişten tutarları, tarihi ve yeri 
 Motoor, bakım aralıklarını üreticinin bakım kitapçığından, yaygın servis uygulamalarından veya sizin belirlediklerinizden önerir ve her aralık kaynağını gösterir. Hatırlatıcılar, girdiğiniz kilometre değerlerine ve tarihlere bağlıdır.
 
 Hatırlatıcılar profesyonel tavsiye değil, yol göstericidir. Aracınızın resmi bakım planını her zaman kontrol edin ve yetkin bir ustanın önerilerine uyun. Motoor, kaçırılan, geciken veya yanlış yapılan bakımlardan ya da bunlardan doğan zararlardan sorumlu değildir.
+
+Vergi, sigorta, muayene ve ehliyet yenileme hatırlatıcıları, girdiğiniz son tarihleri kullanır. Bunları belgelerinizle ve onları düzenleyen kurum veya sigorta şirketiyle karşılaştırın. Motoor, kaçırılan veya geciken bir yenilemeden doğan cezalardan, sona eren sigorta teminatından veya diğer yaptırımlardan sorumlu değildir.
 
 ## Kabul edilebilir kullanım
 

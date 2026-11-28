@@ -11,13 +11,14 @@ description: "Motoor réunit au même endroit le carburant, les entretiens et le
 {% assign t = site.data.i18n[page.lang] %}
 {% assign lp = '' %}{% if page.lang != 'en' %}{% assign lp = '/' | append: page.lang %}{% endif %}
 
-Motoor réunit au même endroit le carburant, les entretiens et les dépenses de vos voitures, motos, vélos et véhicules électriques, et vous prévient avant qu’un entretien soit dû.
+Motoor réunit au même endroit le carburant, les entretiens et les dépenses de vos voitures, motos, vélos et véhicules électriques, et vous prévient avant qu’un entretien ou un renouvellement soit dû.
 
 ## Comment fonctionne Motoor
 
 - **Enregistrez un véhicule en une minute environ.** Touchez « Commencer » et connectez-vous avec Google, Apple ou votre e-mail, puis choisissez la marque, la catégorie et la motorisation du véhicule. Motoor vous propose un plan d’entretien.
 - **Notez carburant ou recharge, entretiens et dépenses** en quelques gestes. Motoor calcule la consommation et ce que coûte réellement chaque véhicule.
 - **Recevez des rappels selon la distance ou la durée**, au premier des deux termes atteint, pour savoir ce qui est en retard, ce qui arrive bientôt et ce qui peut attendre.
+- **Ne manquez plus aucun renouvellement.** Les rappels de taxes, d’assurance, de contrôle technique et de permis de conduire se déclenchent avant leur échéance, gratuitement quelle que soit la formule.
 
 ## Nos principes
 

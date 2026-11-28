@@ -11,13 +11,14 @@ description: "Motoor, araçlarınızın yakıt, bakım ve masraf kayıtlarını 
 {% assign t = site.data.i18n[page.lang] %}
 {% assign lp = '' %}{% if page.lang != 'en' %}{% assign lp = '/' | append: page.lang %}{% endif %}
 
-Motoor; otomobilleriniz, motosikletleriniz, bisikletleriniz ve elektrikli araçlarınız için yakıt, bakım ve masraf kayıtlarını tek bir yerde tutar ve bakım zamanı gelmeden sizi uyarır.
+Motoor; otomobilleriniz, motosikletleriniz, bisikletleriniz ve elektrikli araçlarınız için yakıt, bakım ve masraf kayıtlarını tek bir yerde tutar ve bakım ile yenileme zamanı gelmeden sizi uyarır.
 
 ## Motoor nasıl çalışır
 
 - **Bir aracı yaklaşık bir dakikada kaydedin.** “Başlayın”a dokunup Google, Apple veya e-posta ile giriş yapın; ardından aracın markasını, sınıfını ve güç aktarma sistemini seçin. Motoor onun için bir bakım planı önersin.
 - **Yakıt veya şarj, bakım ve masrafları** birkaç dokunuşla kaydedin. Motoor tüketimi ve her aracın gerçekte neye mal olduğunu hesaplar.
 - **Mesafeye veya zamana göre hatırlatıcılar alın**, hangisi önce gelirse; böylece neyin geciktiğini, neyin yaklaştığını ve neyin bekleyebileceğini bilirsiniz.
+- **Hiçbir yenilemeyi kaçırmayın.** Vergi, sigorta, muayene ve ehliyet hatırlatıcıları son tarihten önce uyarır; her planda ücretsizdir.
 
 ## İnandıklarımız
 

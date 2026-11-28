@@ -9,13 +9,14 @@ lede: A calm logbook for every vehicle you own.
 {% assign t = site.data.i18n[page.lang] %}
 {% assign lp = '' %}{% if page.lang != 'en' %}{% assign lp = '/' | append: page.lang %}{% endif %}
 
-Motoor keeps the fuel, service and cost records for your cars, motorcycles, bicycles and electric vehicles in one place, and reminds you before maintenance is due.
+Motoor keeps the fuel, service and cost records for your cars, motorcycles, bicycles and electric vehicles in one place, and reminds you before maintenance and renewals are due.
 
 ## How Motoor works
 
 - **Register a vehicle in about a minute.** Tap “Get started” and sign in with Google, Apple or email, then choose the vehicle’s make, class and powertrain. Motoor proposes a service schedule for it.
 - **Log fuel or charging, services and costs** in a few taps. Motoor works out consumption and what each vehicle really costs.
 - **Get reminders by distance or by time**, whichever comes first, so you know what’s overdue, what’s due soon and what can wait.
+- **Never miss a renewal.** Tax, insurance, inspection and driving licence reminders fire before their due date, free on every plan.
 
 ## What we believe
 

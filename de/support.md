@@ -40,6 +40,13 @@ description: Antworten auf häufige Fragen und ein direkter Draht zu der Person,
 </details>
 
 <details class="mt-faq">
+<summary>Wie funktionieren Erinnerungen für Steuer, Versicherung und Führerschein?</summary>
+<div>
+<p>Öffnen Sie den Tab <strong>Erinnerungen</strong> und tippen Sie auf <strong>Erinnerung hinzufügen</strong>, oder legen Sie eine auf der Seite eines Fahrzeugs an. Erinnerungen für Kfz-Steuer, Versicherung, Hauptuntersuchung und Führerschein sind in jedem Tarif kostenlos. Geben Sie das Fälligkeitsdatum ein und wie oft es sich wiederholt, zum Beispiel jährlich. Wenn Sie die Zahlung als Kosten mit der Kategorie Steuer, Versicherung oder Hauptuntersuchung eintragen, schlägt Motoor das nächste Fälligkeitsdatum ausgehend vom vorherigen vor, sodass eine frühe oder späte Zahlung es nicht verschiebt. Ein Führerschein gehört zu Ihnen, nicht zu einem Fahrzeug, und erscheint unter <strong>Ich</strong>. Motoor erinnert Sie vorab (einstellbar unter <strong>Einstellungen → Vorlaufzeit für Verlängerungen</strong>, standardmäßig 30 Tage) und noch einmal am Fälligkeitstag.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Ich habe Premium gekauft, aber es ist nicht freigeschaltet</summary>
 <div>
 <p>Öffnen Sie <strong>Einstellungen → Premium → Kauf wiederherstellen</strong>, während Sie mit demselben Konto angemeldet sind, mit dem Sie gekauft haben. Wenn das nicht hilft, schreiben Sie uns eine E-Mail mit der Bestellnummer aus Ihrem Google-Play- oder App-Store-Beleg.</p>

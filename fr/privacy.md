@@ -35,7 +35,7 @@ Cette politique s’applique à l’application Motoor sur Android et iOS, aux p
 
 - véhicules : marque, modèle, catégorie, nom, immatriculation, année, relevés du compteur, notes et photos
 - pleins et recharges, entretiens, dépenses, lieux et notes
-- rappels et leurs échéances
+- rappels, leur programmation et leurs dates d’échéance, et les informations que vous y ajoutez, comme un assureur, un numéro de contrat, ou le titulaire et la catégorie d’un permis de conduire
 - tickets, scans et autres fichiers que vous joignez
 - documents du véhicule que vous ajoutez, comme la carte grise, l’assurance et la garantie
 - vos réglages, comme les unités, la devise, la langue et le thème
@@ -110,7 +110,7 @@ Les services Firebase sont exploités par Google et peuvent traiter des données
 
 | Autorisation | Pourquoi | Si vous refusez |
 |---|---|---|
-| Notifications | Pour vous rappeler qu’un entretien arrive à échéance | Les rappels restent visibles dans l’application |
+| Notifications | Pour vous rappeler qu’un entretien ou un renouvellement arrive à échéance | Les rappels restent visibles dans l’application |
 | Appareil photo | Pour photographier les tickets et les véhicules | Vous pouvez plutôt choisir des photos ou fichiers existants |
 | Photos et fichiers | Pour joindre une photo ou un PDF que vous avez déjà | Vous pouvez plutôt utiliser l’appareil photo |
 

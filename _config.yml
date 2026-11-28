@@ -6,7 +6,7 @@
 title: Motoor
 tagline: The calm logbook for every vehicle you own
 description: >-
-  Motoor keeps service reminders, fuel, costs and history for your car,
+  Motoor keeps service and renewal reminders, fuel, costs and history for your car,
   motorcycle or bicycle in one place.
 
 # Site address. For a custom domain (e.g. https://motoor.app) set url to it and
@@ -31,7 +31,7 @@ stores:
 # what the app really does. They must also match your Google Play Data safety
 # form and your App Store privacy labels.
 privacy:
-  updated: 2026-10-30               # change whenever the policy changes
+  updated: 2026-11-28               # change whenever the policy changes
   crash_reporting: "Firebase Crashlytics"   # "" if none
   analytics: "Firebase Analytics"          # "" if none
   deletion_grace_days: 30                  # restore window after Delete account

@@ -11,13 +11,14 @@ description: "Motoor tiene in un unico posto carburante, interventi e spese dei 
 {% assign t = site.data.i18n[page.lang] %}
 {% assign lp = '' %}{% if page.lang != 'en' %}{% assign lp = '/' | append: page.lang %}{% endif %}
 
-Motoor tiene in un unico posto carburante, interventi e spese di auto, moto, biciclette e veicoli elettrici, e ti avvisa prima che sia ora di fare manutenzione.
+Motoor tiene in un unico posto carburante, interventi e spese di auto, moto, biciclette e veicoli elettrici, e ti avvisa prima che sia ora di fare manutenzione o un rinnovo.
 
 ## Come funziona Motoor
 
 - **Registra un veicolo in circa un minuto.** Tocca “Inizia” e accedi con Google, Apple o email, poi scegli marca, categoria e alimentazione del veicolo. Motoor ti propone un piano di manutenzione.
 - **Registra carburante o ricarica, interventi e spese** con pochi tocchi. Motoor calcola i consumi e quanto costa davvero ogni veicolo.
 - **Ricevi promemoria per distanza o per tempo**, a seconda di quale arriva prima, così sai cosa è scaduto, cosa scade a breve e cosa può aspettare.
+- **Non perdere mai un rinnovo.** I promemoria per bollo, assicurazione, revisione e patente scattano prima della scadenza, gratis con qualsiasi piano.
 
 ## In cosa crediamo
 

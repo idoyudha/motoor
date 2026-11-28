@@ -11,13 +11,14 @@ description: "Motoor hält Tank-, Wartungs- und Kostendaten Ihrer Fahrzeuge an e
 {% assign t = site.data.i18n[page.lang] %}
 {% assign lp = '' %}{% if page.lang != 'en' %}{% assign lp = '/' | append: page.lang %}{% endif %}
 
-Motoor hält die Tank-, Wartungs- und Kostendaten Ihrer Autos, Motorräder, Fahrräder und Elektrofahrzeuge an einem Ort und erinnert Sie, bevor eine Wartung fällig ist.
+Motoor hält die Tank-, Wartungs- und Kostendaten Ihrer Autos, Motorräder, Fahrräder und Elektrofahrzeuge an einem Ort und erinnert Sie, bevor eine Wartung oder Verlängerung fällig ist.
 
 ## So funktioniert Motoor
 
 - **Ein Fahrzeug in etwa einer Minute anlegen.** Tippen Sie auf „Loslegen“ und melden Sie sich mit Google, Apple oder E-Mail an. Wählen Sie dann Marke, Klasse und Antrieb des Fahrzeugs, und Motoor schlägt einen Wartungsplan dafür vor.
 - **Tanken oder Laden, Wartungen und Kosten erfassen** mit wenigen Fingertipps. Motoor berechnet den Verbrauch und was jedes Fahrzeug wirklich kostet.
 - **Erinnerungen nach Strecke oder Zeit**, je nachdem, was zuerst eintritt. So sehen Sie, was überfällig ist, was bald fällig wird und was warten kann.
+- **Keine Verlängerung mehr verpassen.** Erinnerungen für Kfz-Steuer, Versicherung, Hauptuntersuchung und Führerschein melden sich vor dem Fälligkeitsdatum, kostenlos in jedem Tarif.
 
 ## Woran wir glauben
 

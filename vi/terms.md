@@ -4,7 +4,7 @@ title: Điều khoản và điều kiện
 permalink: /vi/terms/
 ref: /terms/
 lang: vi
-updated: 2026-10-30
+updated: 2026-11-28
 lede: "Các quy tắc sử dụng Motoor, những gì có trong Premium, và những gì chúng tôi chịu và không chịu trách nhiệm."
 description: "Các quy tắc sử dụng Motoor, những gì có trong Premium, và những gì chúng tôi chịu và không chịu trách nhiệm."
 ---
@@ -33,9 +33,9 @@ Bạn đăng nhập bằng Google, bằng Apple trên iOS, hoặc bằng email v
 
 ## Free và Premium
 
-**Free** cung cấp sổ ghi chép đầy đủ cho một phương tiện đang hoạt động: nhiên liệu và sạc, bảo dưỡng, chi phí, lời nhắc và lịch sử.
+**Free** cung cấp sổ ghi chép đầy đủ cho một phương tiện đang hoạt động: nhiên liệu và sạc, bảo dưỡng, chi phí, lời nhắc bảo dưỡng và gia hạn, và lịch sử.
 
-**Premium** bỏ giới hạn số phương tiện và thêm các tính năng như quét hóa đơn, chia sẻ lịch sử xe và chuyển nhượng xe. Giá **1,30 US$ mỗi tháng** hoặc **10,80 US$ mỗi năm**. Giá được cố định bằng đô la Mỹ; cửa hàng có thể hiển thị bằng đơn vị tiền tệ địa phương và cộng thêm thuế địa phương.
+**Premium** bỏ giới hạn số phương tiện và thêm các tính năng như lời nhắc bảo dưỡng và lời nhắc khác của riêng bạn, quét hóa đơn, chia sẻ lịch sử xe và chuyển nhượng xe. Giá **1,30 US$ mỗi tháng** hoặc **10,80 US$ mỗi năm**. Giá được cố định bằng đô la Mỹ; cửa hàng có thể hiển thị bằng đơn vị tiền tệ địa phương và cộng thêm thuế địa phương.
 
 **Giới hạn tệp.** Free có 1 ảnh và 1 giấy tờ cho mỗi xe, cùng 1 tệp đính kèm cho mỗi mục ghi. Premium có 10 ảnh và 10 giấy tờ cho mỗi xe, cùng 5 tệp đính kèm cho mỗi mục ghi. Mỗi tệp tối đa 10 MB.
 
@@ -72,6 +72,8 @@ Quét hóa đơn thuộc Premium. Motoor đọc tổng tiền, ngày và địa 
 Motoor đề xuất chu kỳ bảo dưỡng từ sổ bảo dưỡng của nhà sản xuất, từ thông lệ phổ biến của các xưởng, hoặc từ những gì bạn tự đặt, và mỗi chu kỳ đều cho biết nguồn gốc. Lời nhắc phụ thuộc vào số công-tơ-mét và ngày tháng bạn nhập.
 
 Lời nhắc là hướng dẫn, không phải lời khuyên chuyên môn. Hãy luôn kiểm tra lịch bảo dưỡng chính thức của xe và làm theo lời khuyên của thợ có chuyên môn. Motoor không chịu trách nhiệm về việc bảo dưỡng bị bỏ lỡ, trễ hoặc sai, hay bất kỳ hư hỏng nào phát sinh.
+
+Lời nhắc gia hạn thuế, bảo hiểm, đăng kiểm và bằng lái dùng ngày đến hạn do bạn nhập. Hãy đối chiếu chúng với giấy tờ của bạn và với cơ quan hoặc công ty bảo hiểm đã cấp. Motoor không chịu trách nhiệm về tiền phạt, bảo hiểm hết hiệu lực hay các hình phạt khác do việc gia hạn bị bỏ lỡ hoặc trễ.
 
 ## Sử dụng được chấp nhận
 

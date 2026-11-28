@@ -3,7 +3,7 @@ layout: page
 title: Terms and Conditions
 permalink: /terms/
 ref: /terms/
-updated: 2026-10-30
+updated: 2026-11-28
 lede: The rules for using Motoor, what Premium includes, and what we are and aren’t responsible for.
 ---
 {% assign p = site.privacy %}
@@ -34,9 +34,9 @@ You sign in with Google, with Apple on iOS, or with your email and a password. A
 
 ## Free and Premium
 
-**Free** gives you a complete logbook for one active vehicle: fuel and charging, services, costs, reminders and history.
+**Free** gives you a complete logbook for one active vehicle: fuel and charging, services, costs, service and renewal reminders, and history.
 
-**Premium** removes the vehicle limit and adds features such as receipt scanning, sharing a vehicle’s history and transferring a vehicle. It costs **US$1.30 per month** or **US$10.80 per year**. Prices are fixed in US dollars; the store may show them in your local currency and add local taxes.
+**Premium** removes the vehicle limit and adds features such as your own service and other reminders, receipt scanning, sharing a vehicle’s history and transferring a vehicle. It costs **US$1.30 per month** or **US$10.80 per year**. Prices are fixed in US dollars; the store may show them in your local currency and add local taxes.
 
 **File limits.** Free holds 1 photo and 1 document per vehicle, and 1 attachment per log entry. Premium holds 10 photos and 10 documents per vehicle, and 5 attachments per log entry. Each file can be up to 10 MB.
 
@@ -73,6 +73,8 @@ Receipt scanning is part of Premium. Motoor reads the totals, date and place fro
 Motoor proposes service intervals from the manufacturer’s service book, from common workshop practice, or from what you set yourself, and every interval shows where it came from. Reminders depend on the odometer readings and dates you enter.
 
 Reminders are a guide, not professional advice. Always check your vehicle’s official service schedule and follow the advice of a qualified mechanic. Motoor is not responsible for maintenance that is missed, late or wrong, or for any damage that follows.
+
+Renewal reminders for tax, insurance, inspection and driving licences use the due dates you enter. Check them against your documents and the authority or insurer that issued them. Motoor is not responsible for fines, lapsed cover or other penalties from a renewal that is missed or late.
 
 ## Acceptable use
 

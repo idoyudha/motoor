@@ -4,7 +4,7 @@ title: Allgemeine Geschäftsbedingungen
 permalink: /de/terms/
 ref: /terms/
 lang: de
-updated: 2026-10-30
+updated: 2026-11-28
 lede: "Die Regeln für die Nutzung von Motoor, was Premium umfasst und wofür wir verantwortlich sind und wofür nicht."
 description: "Die Regeln für die Nutzung von Motoor, was Premium umfasst und wofür wir verantwortlich sind und wofür nicht."
 ---
@@ -33,9 +33,9 @@ Sie melden sich mit Google an, unter iOS auch mit Apple, oder mit Ihrer E-Mail-A
 
 ## Free und Premium
 
-**Free** bietet Ihnen ein vollständiges Fahrtenbuch für ein aktives Fahrzeug: Tanken und Laden, Wartungen, Kosten, Erinnerungen und Verlauf.
+**Free** bietet Ihnen ein vollständiges Fahrtenbuch für ein aktives Fahrzeug: Tanken und Laden, Wartungen, Kosten, Wartungs- und Verlängerungserinnerungen sowie Verlauf.
 
-**Premium** hebt die Fahrzeuggrenze auf und bietet zusätzliche Funktionen wie das Scannen von Belegen, das Teilen des Fahrzeugverlaufs und die Übertragung eines Fahrzeugs. Es kostet **1,30 US$ pro Monat** oder **10,80 US$ pro Jahr**. Die Preise sind in US-Dollar festgelegt; der Store kann sie in Ihrer Landeswährung anzeigen und lokale Steuern hinzufügen.
+**Premium** hebt die Fahrzeuggrenze auf und bietet zusätzliche Funktionen wie eigene Wartungs- und sonstige Erinnerungen, das Scannen von Belegen, das Teilen des Fahrzeugverlaufs und die Übertragung eines Fahrzeugs. Es kostet **1,30 US$ pro Monat** oder **10,80 US$ pro Jahr**. Die Preise sind in US-Dollar festgelegt; der Store kann sie in Ihrer Landeswährung anzeigen und lokale Steuern hinzufügen.
 
 **Dateilimits.** Free umfasst 1 Foto und 1 Dokument pro Fahrzeug sowie 1 Anhang pro Eintrag. Premium umfasst 10 Fotos und 10 Dokumente pro Fahrzeug sowie 5 Anhänge pro Eintrag. Jede Datei darf bis zu 10 MB groß sein.
 
@@ -72,6 +72,8 @@ Das Scannen von Belegen gehört zu Premium. Motoor liest Beträge, Datum und Ort
 Motoor schlägt Wartungsintervalle aus dem Serviceheft des Herstellers, aus üblicher Werkstattpraxis oder aus Ihren eigenen Angaben vor, und jedes Intervall zeigt seine Herkunft. Erinnerungen hängen von den Kilometerständen und Daten ab, die Sie eingeben.
 
 Erinnerungen sind eine Orientierung, keine fachliche Beratung. Prüfen Sie immer den offiziellen Wartungsplan Ihres Fahrzeugs und folgen Sie dem Rat einer qualifizierten Werkstatt. Motoor ist nicht verantwortlich für versäumte, verspätete oder fehlerhafte Wartung oder daraus entstehende Schäden.
+
+Verlängerungserinnerungen für Kfz-Steuer, Versicherung, Hauptuntersuchung und Führerschein verwenden die Fälligkeitsdaten, die Sie eingeben. Gleichen Sie sie mit Ihren Unterlagen und der ausstellenden Behörde oder Versicherung ab. Motoor ist nicht verantwortlich für Bußgelder, erloschenen Versicherungsschutz oder andere Nachteile durch eine versäumte oder verspätete Verlängerung.
 
 ## Zulässige Nutzung
 

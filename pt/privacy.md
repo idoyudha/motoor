@@ -35,7 +35,7 @@ Esta política se aplica ao app Motoor no Android e no iOS, às páginas de comp
 
 - veículos: marca, modelo, tipo, nome, placa, ano, leituras do hodômetro, notas e fotos
 - abastecimentos e recargas, serviços, gastos, locais e notas
-- lembretes e suas programações
+- lembretes, suas programações e datas de vencimento, e os detalhes que você adiciona a eles, como a seguradora, o número da apólice, ou o titular e a categoria de uma carteira de motorista
 - comprovantes, digitalizações e outros arquivos que você anexar
 - documentos do veículo que você adicionar, como registro, seguro e garantia
 - suas configurações, como unidades, moeda, idioma e tema
@@ -110,7 +110,7 @@ Os serviços do Firebase são operados pelo Google e podem processar dados fora 
 
 | Permissão | Por quê | Se você recusar |
 |---|---|---|
-| Notificações | Para lembrar você quando um serviço estiver próximo | Os lembretes continuam aparecendo dentro do app |
+| Notificações | Para lembrar você quando um serviço ou uma renovação estiver próximo | Os lembretes continuam aparecendo dentro do app |
 | Câmera | Para fotografar comprovantes e veículos | Você pode escolher fotos ou arquivos existentes |
 | Fotos e arquivos | Para anexar uma foto ou PDF que você já tem | Você pode usar a câmera |
 

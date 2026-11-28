@@ -35,7 +35,7 @@ Diese Erklärung gilt für die Motoor-App unter Android und iOS, für die von Mo
 
 - Fahrzeuge: Marke, Modell, Klasse, Name, Kennzeichen, Baujahr, Kilometerstände, Notizen und Fotos
 - Tank- und Ladeeinträge, Wartungen, Kosten, Orte und Notizen
-- Erinnerungen und ihre Zeitpläne
+- Erinnerungen, ihre Zeitpläne und Fälligkeitsdaten sowie Angaben, die Sie hinzufügen, etwa Versicherer, Versicherungsnummer oder Inhaber und Klasse eines Führerscheins
 - Belege, Scans und andere Dateien, die Sie anhängen
 - Fahrzeugdokumente, die Sie hinzufügen, zum Beispiel Zulassung, Versicherung und Garantie
 - Ihre Einstellungen, etwa Einheiten, Währung, Sprache und Design
@@ -110,7 +110,7 @@ Firebase-Dienste werden von Google betrieben und können Daten außerhalb Indone
 
 | Berechtigung | Warum | Wenn Sie ablehnen |
 |---|---|---|
-| Benachrichtigungen | Um Sie an fällige Wartungen zu erinnern | Erinnerungen erscheinen weiterhin in der App |
+| Benachrichtigungen | Um Sie an fällige Wartungen und Verlängerungen zu erinnern | Erinnerungen erscheinen weiterhin in der App |
 | Kamera | Um Belege und Fahrzeuge zu fotografieren | Sie können stattdessen vorhandene Fotos oder Dateien auswählen |
 | Fotos und Dateien | Um ein vorhandenes Foto oder PDF anzuhängen | Sie können stattdessen die Kamera verwenden |
 

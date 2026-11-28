@@ -40,6 +40,13 @@ description: Risposte alle domande più comuni e un contatto diretto con la pers
 </details>
 
 <details class="mt-faq">
+<summary>Come funzionano i promemoria per bollo, assicurazione e patente?</summary>
+<div>
+<p>Apri la scheda <strong>Promemoria</strong> e tocca <strong>Aggiungi promemoria</strong>, oppure aggiungine uno dalla pagina di un veicolo. I promemoria per bollo, assicurazione, revisione e patente sono gratuiti con qualsiasi piano. Inserisci la data di scadenza e ogni quanto si ripete, per esempio ogni anno. Quando registri il pagamento come spesa con la categoria Bollo, Assicurazione o Revisione, Motoor propone la scadenza successiva partendo da quella precedente, così pagare in anticipo o in ritardo non la sposta. La patente appartiene a te, non a un veicolo, e compare sotto <strong>Io</strong>. Motoor ti avvisa in anticipo (puoi impostarlo in <strong>Impostazioni → Preavviso rinnovi</strong>, 30 giorni come impostazione predefinita) e di nuovo il giorno della scadenza.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Ho acquistato Premium ma non è sbloccato</summary>
 <div>
 <p>Apri <strong>Impostazioni → Premium → Ripristina acquisto</strong> dopo aver effettuato l’accesso con lo stesso account con cui l’hai acquistato. Se non funziona, scrivici indicando il numero d’ordine della ricevuta di Google Play o dell’App Store.</p>

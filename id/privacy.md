@@ -35,7 +35,7 @@ Kebijakan ini berlaku untuk aplikasi Motoor di Android dan iOS, untuk halaman be
 
 - kendaraan: merek, model, jenis, nama, nomor registrasi, tahun, angka odometer, catatan, dan foto
 - catatan bahan bakar dan pengisian daya, servis, biaya, tempat, dan catatan
-- pengingat beserta jadwalnya
+- pengingat beserta jadwal dan tanggal jatuh temponya, serta detail yang Anda tambahkan, seperti perusahaan asuransi, nomor polis, atau nama pemegang dan golongan SIM
 - struk, hasil pindaian, dan file lain yang Anda lampirkan
 - dokumen kendaraan yang Anda tambahkan, seperti STNK, asuransi, dan garansi
 - pengaturan Anda, seperti satuan, mata uang, bahasa, dan tema
@@ -110,7 +110,7 @@ Layanan Firebase dijalankan oleh Google dan dapat memproses data di luar Indones
 
 | Izin | Alasan | Jika Anda menolak |
 |---|---|---|
-| Notifikasi | Untuk mengingatkan Anda saat servis jatuh tempo | Pengingat tetap tampil di dalam aplikasi |
+| Notifikasi | Untuk mengingatkan Anda saat servis atau perpanjangan jatuh tempo | Pengingat tetap tampil di dalam aplikasi |
 | Kamera | Untuk memotret struk dan kendaraan | Anda dapat memilih foto atau file yang sudah ada |
 | Foto dan file | Untuk melampirkan foto atau PDF yang sudah Anda miliki | Anda dapat menggunakan kamera sebagai gantinya |
 

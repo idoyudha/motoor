@@ -40,6 +40,13 @@ description: 常见问题解答，以及直接联系 Motoor 开发者的渠道�
 </details>
 
 <details class="mt-faq">
+<summary>税费、保险和驾照提醒如何运作？</summary>
+<div>
+<p>打开 <strong>提醒</strong> 标签页并点按 <strong>添加提醒</strong>，或在车辆页面中添加。税费、保险、年检和驾照提醒在任何方案下均免费。输入到期日和重复频率，例如每年。当你以“税费”“保险”或“年检”类别将付款记录为费用时，Motoor 会根据上一个到期日推算下一个到期日，因此提前或延后付款都不会使其偏移。驾照属于你本人而非某辆车，显示在 <strong>我</strong> 下。Motoor 会提前提醒你（在 <strong>设置 → 续期提前提醒</strong> 中设置，默认提前 30 天），并在到期当天再次提醒。</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>我购买了 Premium，但没有解锁</summary>
 <div>
 <p>请在登录购买时所用的同一个账户的情况下，打开 <strong>设置 → Premium → 恢复购买</strong>。如果仍然无效，请将 Google Play 或 App Store 收据上的订单号通过电子邮件发给我们。</p>

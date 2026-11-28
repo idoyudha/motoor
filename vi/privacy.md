@@ -35,7 +35,7 @@ Chính sách này áp dụng cho ứng dụng Motoor trên Android và iOS, cho 
 
 - xe: hãng, mẫu xe, loại xe, tên, biển số đăng ký, năm, các chỉ số odo, ghi chú và ảnh
 - các mục nhiên liệu và sạc điện, bảo dưỡng, chi phí, địa điểm và ghi chú
-- nhắc nhở và lịch của chúng
+- nhắc nhở, lịch và ngày đến hạn của chúng, cùng thông tin bạn thêm vào, như công ty bảo hiểm, số hợp đồng bảo hiểm, hoặc người đứng tên và hạng của bằng lái
 - hóa đơn, bản quét và các tệp khác bạn đính kèm
 - giấy tờ xe bạn thêm vào, như đăng ký xe, bảo hiểm và bảo hành
 - cài đặt của bạn, như đơn vị, tiền tệ, ngôn ngữ và chủ đề
@@ -110,7 +110,7 @@ Các dịch vụ Firebase do Google vận hành và có thể xử lý dữ li�
 
 | Quyền | Lý do | Nếu bạn từ chối |
 |---|---|---|
-| Thông báo | Để nhắc bạn khi đến hạn bảo dưỡng | Nhắc nhở vẫn hiển thị trong ứng dụng |
+| Thông báo | Để nhắc bạn khi đến hạn bảo dưỡng hoặc gia hạn | Nhắc nhở vẫn hiển thị trong ứng dụng |
 | Máy ảnh | Để chụp ảnh hóa đơn và xe | Bạn có thể chọn ảnh hoặc tệp có sẵn |
 | Ảnh và tệp | Để đính kèm ảnh hoặc PDF bạn đã có | Bạn có thể dùng máy ảnh thay thế |
 

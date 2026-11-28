@@ -35,7 +35,7 @@ Questa informativa si applica all’app Motoor su Android e iOS, alle pagine di 
 
 - veicoli: marca, modello, categoria, nome, targa, anno, letture del contachilometri, note e foto
 - rifornimenti e ricariche, interventi, spese, luoghi e note
-- promemoria e relative scadenze
+- promemoria, relative pianificazioni e scadenze, e i dettagli che aggiungi, come la compagnia assicurativa, il numero di polizza, o il titolare e la categoria di una patente di guida
 - scontrini, scansioni e altri file che alleghi
 - documenti del veicolo che aggiungi, come libretto di circolazione, assicurazione e garanzia
 - le tue impostazioni, come unità, valuta, lingua e tema
@@ -110,7 +110,7 @@ I servizi Firebase sono gestiti da Google e possono trattare dati al di fuori de
 
 | Autorizzazione | Perché | Se rifiuti |
 |---|---|---|
-| Notifiche | Per ricordarti quando è previsto un intervento | I promemoria vengono comunque mostrati nell’app |
+| Notifiche | Per ricordarti quando è previsto un intervento o un rinnovo | I promemoria vengono comunque mostrati nell’app |
 | Fotocamera | Per fotografare scontrini e veicoli | Puoi scegliere foto o file esistenti |
 | Foto e file | Per allegare una foto o un PDF che hai già | Puoi usare la fotocamera |
 

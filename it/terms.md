@@ -4,7 +4,7 @@ title: Termini e condizioni
 permalink: /it/terms/
 ref: /terms/
 lang: it
-updated: 2026-10-30
+updated: 2026-11-28
 lede: "Le regole per usare Motoor, cosa include Premium e di cosa siamo e non siamo responsabili."
 description: "Le regole per usare Motoor, cosa include Premium e di cosa siamo e non siamo responsabili."
 ---
@@ -33,9 +33,9 @@ Accedi con Google, con Apple su iOS, oppure con la tua email e una password. Ser
 
 ## Free e Premium
 
-**Free** ti offre un libretto completo per un veicolo attivo: carburante e ricarica, interventi, spese, promemoria e cronologia.
+**Free** ti offre un libretto completo per un veicolo attivo: carburante e ricarica, interventi, spese, promemoria di manutenzione e rinnovi, e cronologia.
 
-**Premium** elimina il limite di veicoli e aggiunge funzioni come la scansione delle ricevute, la condivisione della cronologia di un veicolo e il trasferimento di un veicolo. Costa **1,30 US$ al mese** o **10,80 US$ all’anno**. I prezzi sono fissati in dollari statunitensi; lo store può mostrarli nella tua valuta e aggiungere le imposte locali.
+**Premium** elimina il limite di veicoli e aggiunge funzioni come promemoria di manutenzione e altri personalizzati, la scansione delle ricevute, la condivisione della cronologia di un veicolo e il trasferimento di un veicolo. Costa **1,30 US$ al mese** o **10,80 US$ all’anno**. I prezzi sono fissati in dollari statunitensi; lo store può mostrarli nella tua valuta e aggiungere le imposte locali.
 
 **Limiti dei file.** Free include 1 foto e 1 documento per veicolo, e 1 allegato per registrazione. Premium include 10 foto e 10 documenti per veicolo, e 5 allegati per registrazione. Ogni file può arrivare a 10 MB.
 
@@ -72,6 +72,8 @@ La scansione delle ricevute fa parte di Premium. Motoor legge importi, data e lu
 Motoor propone intervalli di manutenzione dal libretto di manutenzione del costruttore, dalla prassi comune delle officine o da ciò che imposti tu, e ogni intervallo indica la sua fonte. I promemoria dipendono dalle letture del contachilometri e dalle date che inserisci.
 
 I promemoria sono indicativi e non sono una consulenza professionale. Controlla sempre il piano di manutenzione ufficiale del tuo veicolo e segui il parere di un meccanico qualificato. Motoor non è responsabile di manutenzioni saltate, in ritardo o errate, né dei danni che ne derivano.
+
+I promemoria di rinnovo per bollo, assicurazione, revisione e patente usano le scadenze che inserisci. Verificale sui tuoi documenti e presso l’ente o la compagnia assicurativa che li ha emessi. Motoor non è responsabile di multe, coperture scadute o altre sanzioni dovute a un rinnovo saltato o in ritardo.
 
 ## Uso consentito
 

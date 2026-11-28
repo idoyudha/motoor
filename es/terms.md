@@ -4,7 +4,7 @@ title: Términos y condiciones
 permalink: /es/terms/
 ref: /terms/
 lang: es
-updated: 2026-10-30
+updated: 2026-11-28
 lede: "Las reglas para usar Motoor, qué incluye Premium y de qué somos y no somos responsables."
 description: "Las reglas para usar Motoor, qué incluye Premium y de qué somos y no somos responsables."
 ---
@@ -33,9 +33,9 @@ Inicias sesión con Google, con Apple en iOS, o con tu correo electrónico y una
 
 ## Free y Premium
 
-**Free** te da un registro completo para un vehículo activo: combustible y carga, mantenimientos, gastos, recordatorios e historial.
+**Free** te da un registro completo para un vehículo activo: combustible y carga, mantenimientos, gastos, recordatorios de mantenimiento y renovaciones, e historial.
 
-**Premium** elimina el límite de vehículos y añade funciones como el escaneo de recibos, compartir el historial de un vehículo y transferir un vehículo. Cuesta **US$1,30 al mes** o **US$10,80 al año**. Los precios están fijados en dólares estadounidenses; la tienda puede mostrarlos en tu moneda local y añadir impuestos locales.
+**Premium** elimina el límite de vehículos y añade funciones como tus propios recordatorios de mantenimiento y de otro tipo, el escaneo de recibos, compartir el historial de un vehículo y transferir un vehículo. Cuesta **US$1,30 al mes** o **US$10,80 al año**. Los precios están fijados en dólares estadounidenses; la tienda puede mostrarlos en tu moneda local y añadir impuestos locales.
 
 **Límites de archivos.** Free incluye 1 foto y 1 documento por vehículo, y 1 archivo adjunto por entrada. Premium incluye 10 fotos y 10 documentos por vehículo, y 5 archivos adjuntos por entrada. Cada archivo puede ocupar hasta 10 MB.
 
@@ -72,6 +72,8 @@ El escaneo de recibos forma parte de Premium. Motoor lee los importes, la fecha 
 Motoor propone intervalos de mantenimiento a partir del libro de mantenimiento del fabricante, de la práctica habitual de los talleres o de lo que tú configures, y cada intervalo indica de dónde viene. Los recordatorios dependen de las lecturas del odómetro y las fechas que introduces.
 
 Los recordatorios son una guía, no asesoramiento profesional. Consulta siempre el plan de mantenimiento oficial de tu vehículo y sigue el consejo de un mecánico cualificado. Motoor no se hace responsable del mantenimiento omitido, tardío o incorrecto, ni de los daños que se deriven.
+
+Los recordatorios de renovación de impuestos, seguro, inspección técnica y licencia de conducir usan las fechas de vencimiento que introduces. Compruébalas con tus documentos y con la autoridad o aseguradora que los emitió. Motoor no se hace responsable de multas, coberturas vencidas u otras sanciones derivadas de una renovación omitida o tardía.
 
 ## Uso aceptable
 

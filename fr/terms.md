@@ -4,7 +4,7 @@ title: Conditions générales
 permalink: /fr/terms/
 ref: /terms/
 lang: fr
-updated: 2026-10-30
+updated: 2026-11-28
 lede: "Les règles d’utilisation de Motoor, ce que comprend Premium, et ce dont nous sommes responsables ou non."
 description: "Les règles d’utilisation de Motoor, ce que comprend Premium, et ce dont nous sommes responsables ou non."
 ---
@@ -33,9 +33,9 @@ Vous vous connectez avec Google, avec Apple sur iOS, ou avec votre e-mail et un 
 
 ## Free et Premium
 
-**Free** vous offre un carnet complet pour un véhicule actif : carburant et recharge, entretiens, dépenses, rappels et historique.
+**Free** vous offre un carnet complet pour un véhicule actif : carburant et recharge, entretiens, dépenses, rappels d’entretien et de renouvellement, et historique.
 
-**Premium** supprime la limite de véhicules et ajoute des fonctions comme la numérisation des tickets, le partage de l’historique d’un véhicule et le transfert d’un véhicule. Il coûte **1,30 US$ par mois** ou **10,80 US$ par an**. Les prix sont fixés en dollars américains ; le store peut les afficher dans votre devise et ajouter les taxes locales.
+**Premium** supprime la limite de véhicules et ajoute des fonctions comme vos propres rappels d’entretien et autres, la numérisation des tickets, le partage de l’historique d’un véhicule et le transfert d’un véhicule. Il coûte **1,30 US$ par mois** ou **10,80 US$ par an**. Les prix sont fixés en dollars américains ; le store peut les afficher dans votre devise et ajouter les taxes locales.
 
 **Limites de fichiers.** Free comprend 1 photo et 1 document par véhicule, et 1 pièce jointe par entrée. Premium comprend 10 photos et 10 documents par véhicule, et 5 pièces jointes par entrée. Chaque fichier peut peser jusqu’à 10 Mo.
 
@@ -72,6 +72,8 @@ La numérisation des tickets fait partie de Premium. Motoor lit les montants, la
 Motoor propose des intervalles d’entretien tirés du carnet d’entretien du constructeur, des pratiques courantes des garages ou de vos propres réglages, et chaque intervalle indique sa source. Les rappels dépendent des relevés du compteur et des dates que vous saisissez.
 
 Les rappels sont indicatifs et ne constituent pas un conseil professionnel. Vérifiez toujours le plan d’entretien officiel de votre véhicule et suivez l’avis d’un mécanicien qualifié. Motoor n’est pas responsable d’un entretien oublié, tardif ou incorrect, ni des dommages qui en résultent.
+
+Les rappels de renouvellement pour les taxes, l’assurance, le contrôle technique et le permis de conduire utilisent les échéances que vous saisissez. Vérifiez-les sur vos documents et auprès de l’administration ou de l’assureur qui les a émis. Motoor n’est pas responsable des amendes, d’une couverture expirée ou d’autres pénalités liées à un renouvellement oublié ou tardif.
 
 ## Utilisation acceptable
 

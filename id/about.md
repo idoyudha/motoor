@@ -11,13 +11,14 @@ description: "Motoor menyimpan catatan bahan bakar, servis, dan biaya kendaraan 
 {% assign t = site.data.i18n[page.lang] %}
 {% assign lp = '' %}{% if page.lang != 'en' %}{% assign lp = '/' | append: page.lang %}{% endif %}
 
-Motoor menyimpan catatan bahan bakar, servis, dan biaya untuk mobil, sepeda motor, sepeda, dan kendaraan listrik Anda di satu tempat, dan mengingatkan Anda sebelum waktunya perawatan.
+Motoor menyimpan catatan bahan bakar, servis, dan biaya untuk mobil, sepeda motor, sepeda, dan kendaraan listrik Anda di satu tempat, dan mengingatkan Anda sebelum waktunya perawatan dan perpanjangan.
 
 ## Cara kerja Motoor
 
 - **Daftarkan kendaraan dalam sekitar satu menit.** Ketuk “Mulai” lalu masuk dengan Google, Apple, atau email, kemudian pilih merek, jenis, dan sistem penggerak kendaraan. Motoor mengusulkan jadwal servisnya.
 - **Catat bahan bakar atau pengisian daya, servis, dan biaya** dengan beberapa ketukan. Motoor menghitung konsumsi dan biaya sebenarnya dari setiap kendaraan.
 - **Dapatkan pengingat berdasarkan jarak atau waktu**, mana yang lebih dulu, sehingga Anda tahu apa yang sudah lewat waktunya, apa yang segera jatuh tempo, dan apa yang masih bisa menunggu.
+- **Jangan lewatkan perpanjangan.** Pengingat pajak kendaraan, asuransi, uji KIR, dan SIM berbunyi sebelum tanggal jatuh temponya, gratis di semua paket.
 
 ## Yang kami yakini
 

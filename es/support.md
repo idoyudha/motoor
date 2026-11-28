@@ -40,6 +40,13 @@ description: Respuestas a preguntas frecuentes y una línea directa con la perso
 </details>
 
 <details class="mt-faq">
+<summary>¿Cómo funcionan los recordatorios de impuestos, seguro y licencia?</summary>
+<div>
+<p>Abre la pestaña <strong>Recordatorios</strong> y toca <strong>Agregar recordatorio</strong>, o agrega uno desde la página de un vehículo. Los recordatorios de impuestos, seguro, inspección técnica y licencia de conducir son gratis en todos los planes. Introduce la fecha de vencimiento y cada cuánto se repite, por ejemplo cada año. Cuando registras el pago como gasto con la categoría Impuestos, Seguro o Inspección, Motoor propone la siguiente fecha de vencimiento a partir de la anterior, así que pagar antes o después no la mueve. La licencia de conducir es tuya, no de un vehículo, y aparece en <strong>Yo</strong>. Motoor te avisa con antelación (configúralo en <strong>Ajustes → Antelación de renovaciones</strong>, 30 días por defecto) y otra vez en la fecha de vencimiento.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Compré Premium pero no está desbloqueado</summary>
 <div>
 <p>Abre <strong>Ajustes → Premium → Restaurar compra</strong> con la sesión iniciada en la misma cuenta con la que lo compraste. Si eso no funciona, escríbenos con el número de pedido de tu recibo de Google Play o del App Store.</p>

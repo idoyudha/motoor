@@ -31,7 +31,7 @@ This policy applies to the Motoor app on Android and iOS, to the share pages Mot
 
 - vehicles: make, model, class, name, registration, year, odometer readings, notes and photos
 - fuel and charging entries, services, costs, places and notes
-- reminders and their schedules
+- reminders, their schedules and due dates, and details you add to them, such as an insurer, policy number, or the holder and class of a driving licence
 - receipts, scans and other files you attach
 - vehicle documents you add, such as registration papers, insurance and warranty
 - your settings, such as units, currency, language and theme
@@ -106,7 +106,7 @@ Firebase services are run by Google and may process data outside Indonesia. Exch
 
 | Permission | Why | If you say no |
 |---|---|---|
-| Notifications | To remind you when a service is due | Reminders still show inside the app |
+| Notifications | To remind you when a service or renewal is due | Reminders still show inside the app |
 | Camera | To photograph receipts and vehicles | You can choose existing photos or files instead |
 | Photos and files | To attach a photo or PDF you already have | You can use the camera instead |
 

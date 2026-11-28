@@ -35,7 +35,7 @@ Esta política se aplica a la app Motoor en Android e iOS, a las páginas para c
 
 - vehículos: marca, modelo, tipo, nombre, matrícula, año, lecturas del odómetro, notas y fotos
 - cargas de combustible y de batería, servicios, gastos, lugares y notas
-- recordatorios y sus calendarios
+- recordatorios, sus calendarios y fechas de vencimiento, y los datos que les añades, como la aseguradora, el número de póliza, o el titular y la clase de una licencia de conducir
 - recibos, escaneos y otros archivos que adjuntes
 - documentos del vehículo que agregues, como la matrícula, el seguro y la garantía
 - tus ajustes, como unidades, moneda, idioma y tema
@@ -110,7 +110,7 @@ Los servicios de Firebase los opera Google y pueden procesar datos fuera de Indo
 
 | Permiso | Por qué | Si dices que no |
 |---|---|---|
-| Notificaciones | Para recordarte cuándo toca un servicio | Los recordatorios se siguen mostrando dentro de la app |
+| Notificaciones | Para recordarte cuándo toca un servicio o una renovación | Los recordatorios se siguen mostrando dentro de la app |
 | Cámara | Para fotografiar recibos y vehículos | Puedes elegir fotos o archivos existentes |
 | Fotos y archivos | Para adjuntar una foto o un PDF que ya tienes | Puedes usar la cámara en su lugar |
 

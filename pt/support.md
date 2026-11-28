@@ -40,6 +40,13 @@ description: Respostas para dúvidas comuns e um canal direto com a pessoa que f
 </details>
 
 <details class="mt-faq">
+<summary>Como funcionam os lembretes de impostos, seguro e CNH?</summary>
+<div>
+<p>Abra a aba <strong>Lembretes</strong> e toque em <strong>Adicionar lembrete</strong>, ou adicione um pela página de um veículo. Lembretes de impostos, seguro, vistoria e carteira de motorista (CNH) são grátis em qualquer plano. Informe a data de vencimento e a frequência com que se repete, por exemplo todo ano. Quando você registra o pagamento como gasto com a categoria Impostos, Seguro ou Vistoria, o Motoor propõe o próximo vencimento a partir do anterior, então pagar antes ou depois não o desloca. A CNH pertence a você, não a um veículo, e aparece em <strong>Eu</strong>. O Motoor avisa você com antecedência (defina em <strong>Configurações → Antecedência das renovações</strong>, 30 dias por padrão) e de novo na data do vencimento.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Comprei o Premium, mas ele não foi desbloqueado</summary>
 <div>
 <p>Abra <strong>Configurações → Premium → Restaurar compra</strong> estando conectado à mesma conta usada na compra. Se não funcionar, envie-nos um e-mail com o número do pedido do seu recibo do Google Play ou da App Store.</p>

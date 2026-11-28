@@ -38,6 +38,13 @@ lede: Answers to common questions, and a direct line to the person who makes Mot
 </details>
 
 <details class="mt-faq">
+<summary>How do tax, insurance and licence reminders work?</summary>
+<div>
+<p>Open the <strong>Reminders</strong> tab and tap <strong>Add reminder</strong>, or add one from a vehicle’s page. Tax, insurance, inspection and driving licence reminders are free on every plan. Enter the due date and how often it repeats, for example every year. When you log the payment as a cost with the Tax, Insurance or Inspection category, Motoor proposes the next due date from the previous one, so paying early or late doesn’t shift it. A driving licence belongs to you, not a vehicle, and shows under <strong>Me</strong>. Motoor reminds you ahead of time (set it in <strong>Settings → Renewal lead time</strong>, 30 days by default) and again on the due date.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>I bought Premium but it isn’t unlocked</summary>
 <div>
 <p>Open <strong>Settings → Premium → Restore purchase</strong> while signed in to the same account you bought it with. If that doesn’t work, email us with the order number from your Google Play or App Store receipt.</p>

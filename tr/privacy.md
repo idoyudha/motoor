@@ -35,7 +35,7 @@ Bu politika; Android ve iOS’taki Motoor uygulaması, Motoor’un oluşturduğu
 
 - araçlar: marka, model, sınıf, ad, plaka, yıl, kilometre sayacı okumaları, notlar ve fotoğraflar
 - yakıt ve şarj kayıtları, bakımlar, masraflar, yerler ve notlar
-- hatırlatıcılar ve planları
+- hatırlatıcılar, planları ve son tarihleri ile bunlara eklediğiniz bilgiler; örneğin sigorta şirketi, poliçe numarası ya da ehliyet sahibi ve sınıfı
 - eklediğiniz fişler, taramalar ve diğer dosyalar
 - eklediğiniz araç belgeleri; örneğin ruhsat, sigorta ve garanti
 - birimler, para birimi, dil ve tema gibi ayarlarınız
@@ -110,7 +110,7 @@ Firebase hizmetleri Google tarafından işletilir ve verileri Endonezya dışın
 
 | İzin | Neden | Reddederseniz |
 |---|---|---|
-| Bildirimler | Bir bakım zamanı geldiğinde size hatırlatmak için | Hatırlatıcılar yine uygulama içinde görünür |
+| Bildirimler | Bir bakımın veya yenilemenin zamanı geldiğinde size hatırlatmak için | Hatırlatıcılar yine uygulama içinde görünür |
 | Kamera | Fişlerin ve araçların fotoğrafını çekmek için | Bunun yerine mevcut fotoğrafları veya dosyaları seçebilirsiniz |
 | Fotoğraflar ve dosyalar | Zaten sahip olduğunuz bir fotoğrafı veya PDF’yi eklemek için | Bunun yerine kamerayı kullanabilirsiniz |
 

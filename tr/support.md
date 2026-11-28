@@ -40,6 +40,13 @@ description: "Sık sorulan soruların yanıtları ve Motoor’u yapan kişiye do
 </details>
 
 <details class="mt-faq">
+<summary>Vergi, sigorta ve ehliyet hatırlatıcıları nasıl çalışır?</summary>
+<div>
+<p><strong>Hatırlatıcılar</strong> sekmesini açıp <strong>Hatırlatıcı ekle</strong>’ye dokunun ya da bir aracın sayfasından ekleyin. Vergi, sigorta, muayene ve ehliyet hatırlatıcıları her planda ücretsizdir. Son tarihi ve ne sıklıkla tekrarlandığını (örneğin her yıl) girin. Ödemeyi Vergi, Sigorta veya Muayene kategorisiyle masraf olarak kaydettiğinizde Motoor bir sonraki son tarihi öncekinden hesaplayarak önerir; böylece erken ya da geç ödemek tarihi kaydırmaz. Ehliyet bir araca değil size aittir ve <strong>Ben</strong> altında görünür. Motoor sizi önceden (<strong>Ayarlar → Yenileme hatırlatma süresi</strong> bölümünden ayarlanır, varsayılan olarak 30 gün) ve son tarihte yeniden uyarır.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Premium satın aldım ama açılmadı</summary>
 <div>
 <p>Satın alırken kullandığınız hesapla giriş yapmışken <strong>Ayarlar → Premium → Satın alımı geri yükle</strong> yolunu izleyin. Bu işe yaramazsa Google Play veya App Store makbuzunuzdaki sipariş numarasıyla bize e-posta gönderin.</p>

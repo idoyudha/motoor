@@ -40,6 +40,13 @@ description: "Giải đáp các câu hỏi thường gặp, và kênh liên hệ
 </details>
 
 <details class="mt-faq">
+<summary>Nhắc nhở thuế, bảo hiểm và bằng lái hoạt động thế nào?</summary>
+<div>
+<p>Mở thẻ <strong>Nhắc nhở</strong> và chạm <strong>Thêm nhắc nhở</strong>, hoặc thêm từ trang của một xe. Nhắc nhở thuế, bảo hiểm, đăng kiểm và bằng lái miễn phí ở mọi gói. Nhập ngày đến hạn và tần suất lặp lại, ví dụ hằng năm. Khi bạn ghi khoản thanh toán thành chi phí với danh mục Thuế, Bảo hiểm hoặc Đăng kiểm, Motoor đề xuất ngày đến hạn tiếp theo tính từ ngày đến hạn trước đó, nên trả sớm hay trễ cũng không làm lệch ngày. Bằng lái thuộc về bạn chứ không thuộc về xe, và hiển thị trong mục <strong>Tôi</strong>. Motoor nhắc bạn trước (đặt trong <strong>Cài đặt → Thời gian nhắc gia hạn</strong>, mặc định 30 ngày) và nhắc lại vào ngày đến hạn.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Tôi đã mua Premium nhưng chưa được mở khóa</summary>
 <div>
 <p>Mở <strong>Cài đặt → Premium → Khôi phục giao dịch mua</strong> khi đang đăng nhập bằng đúng tài khoản mà bạn đã dùng để mua. Nếu vẫn không được, hãy gửi email cho chúng tôi kèm mã đơn hàng trên biên lai Google Play hoặc App Store của bạn.</p>

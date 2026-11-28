@@ -40,6 +40,13 @@ description: 자주 묻는 질문에 대한 답변과 Motoor 개발자에게 직
 </details>
 
 <details class="mt-faq">
+<summary>세금, 보험, 면허 알림은 어떻게 작동하나요?</summary>
+<div>
+<p><strong>알림</strong> 탭을 열고 <strong>알림 추가</strong>를 탭하거나, 차량 페이지에서 추가하세요. 세금, 보험, 정기검사, 운전면허 알림은 모든 요금제에서 무료입니다. 기한일과 반복 주기(예: 매년)를 입력하세요. 결제를 세금, 보험 또는 정기검사 카테고리의 비용으로 기록하면 Motoor가 이전 기한일을 기준으로 다음 기한일을 제안하므로, 일찍 결제하든 늦게 결제하든 기한일이 밀리지 않습니다. 운전면허는 차량이 아니라 사용자 본인에게 속하므로 <strong>나</strong> 아래에 표시됩니다. Motoor는 미리 알려 드리고(<strong>설정 → 갱신 알림 시점</strong>에서 설정, 기본값 30일 전) 기한일 당일에 한 번 더 알려 드립니다.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Premium을 구매했는데 활성화되지 않아요</summary>
 <div>
 <p>구매할 때 사용한 것과 같은 계정으로 로그인한 상태에서 <strong>설정 → Premium → 구매 복원</strong>을 여세요. 그래도 해결되지 않으면 Google Play 또는 App Store 영수증에 있는 주문 번호를 이메일로 보내 주세요.</p>

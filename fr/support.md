@@ -40,6 +40,13 @@ description: Les réponses aux questions fréquentes, et une ligne directe avec 
 </details>
 
 <details class="mt-faq">
+<summary>Comment fonctionnent les rappels de taxes, d’assurance et de permis ?</summary>
+<div>
+<p>Ouvrez l’onglet <strong>Rappels</strong> et touchez <strong>Ajouter un rappel</strong>, ou ajoutez-en un depuis la page d’un véhicule. Les rappels de taxes, d’assurance, de contrôle technique et de permis de conduire sont gratuits quelle que soit la formule. Saisissez la date d’échéance et la fréquence, par exemple chaque année. Lorsque vous enregistrez le paiement comme dépense avec la catégorie Taxes, Assurance ou Contrôle technique, Motoor propose la prochaine échéance à partir de la précédente : payer en avance ou en retard ne la décale donc pas. Un permis de conduire vous appartient, à vous et non à un véhicule, et apparaît sous <strong>Moi</strong>. Motoor vous prévient à l’avance (réglez-le dans <strong>Réglages → Délai de rappel des renouvellements</strong>, 30 jours par défaut) puis le jour de l’échéance.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>J’ai acheté Premium mais il n’est pas débloqué</summary>
 <div>
 <p>Ouvrez <strong>Réglages → Premium → Restaurer l’achat</strong> en étant connecté au même compte que celui utilisé pour l’achat. Si cela ne fonctionne pas, écrivez-nous en indiquant le numéro de commande figurant sur votre reçu Google Play ou App Store.</p>

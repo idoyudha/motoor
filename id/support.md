@@ -40,6 +40,13 @@ description: "Jawaban atas pertanyaan umum, dan jalur langsung ke orang yang mem
 </details>
 
 <details class="mt-faq">
+<summary>Bagaimana cara kerja pengingat pajak, asuransi, dan SIM?</summary>
+<div>
+<p>Buka tab <strong>Pengingat</strong> dan ketuk <strong>Tambah pengingat</strong>, atau tambahkan dari halaman kendaraan. Pengingat pajak kendaraan, asuransi, uji KIR, dan SIM gratis di semua paket. Masukkan tanggal jatuh tempo dan seberapa sering berulang, misalnya setiap tahun. Saat Anda mencatat pembayarannya sebagai biaya dengan kategori Pajak, Asuransi, atau Uji KIR, Motoor mengusulkan tanggal jatuh tempo berikutnya dari tanggal sebelumnya, sehingga membayar lebih awal atau terlambat tidak menggesernya. SIM adalah milik Anda, bukan milik kendaraan, dan tampil di bawah <strong>Saya</strong>. Motoor mengingatkan Anda lebih awal (atur di <strong>Pengaturan → Waktu pengingat perpanjangan</strong>, bawaannya 30 hari) dan sekali lagi pada tanggal jatuh tempo.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Saya sudah membeli Premium tetapi belum terbuka</summary>
 <div>
 <p>Buka <strong>Pengaturan → Premium → Pulihkan pembelian</strong> saat masuk dengan akun yang sama dengan yang Anda gunakan untuk membeli. Jika belum berhasil, kirim email kepada kami dengan nomor pesanan dari struk Google Play atau App Store Anda.</p>

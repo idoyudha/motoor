@@ -4,7 +4,7 @@ title: Termos e condições
 permalink: /pt/terms/
 ref: /terms/
 lang: pt
-updated: 2026-10-30
+updated: 2026-11-28
 lede: "As regras para usar o Motoor, o que o Premium inclui e pelo que somos e não somos responsáveis."
 description: "As regras para usar o Motoor, o que o Premium inclui e pelo que somos e não somos responsáveis."
 ---
@@ -33,9 +33,9 @@ Você entra com o Google, com a Apple no iOS, ou com seu e-mail e uma senha. É 
 
 ## Free e Premium
 
-O **Free** oferece um diário completo para um veículo ativo: combustível e recarga, manutenções, custos, lembretes e histórico.
+O **Free** oferece um diário completo para um veículo ativo: combustível e recarga, manutenções, custos, lembretes de manutenção e renovações, e histórico.
 
-O **Premium** remove o limite de veículos e adiciona recursos como leitura de recibos, compartilhamento do histórico de um veículo e transferência de um veículo. Custa **US$ 1,30 por mês** ou **US$ 10,80 por ano**. Os preços são fixados em dólares americanos; a loja pode exibi-los na sua moeda e adicionar impostos locais.
+O **Premium** remove o limite de veículos e adiciona recursos como lembretes de manutenção e outros personalizados, leitura de recibos, compartilhamento do histórico de um veículo e transferência de um veículo. Custa **US$ 1,30 por mês** ou **US$ 10,80 por ano**. Os preços são fixados em dólares americanos; a loja pode exibi-los na sua moeda e adicionar impostos locais.
 
 **Limites de arquivos.** O Free inclui 1 foto e 1 documento por veículo, e 1 anexo por registro. O Premium inclui 10 fotos e 10 documentos por veículo, e 5 anexos por registro. Cada arquivo pode ter até 10 MB.
 
@@ -72,6 +72,8 @@ A leitura de recibos faz parte do Premium. O Motoor lê os valores, a data e o l
 O Motoor propõe intervalos de manutenção a partir do manual do fabricante, da prática comum das oficinas ou do que você mesmo define, e cada intervalo mostra de onde veio. Os lembretes dependem das leituras do hodômetro e das datas que você informa.
 
 Lembretes são uma orientação, não um conselho profissional. Confira sempre o plano de manutenção oficial do seu veículo e siga a recomendação de um mecânico qualificado. O Motoor não é responsável por manutenção esquecida, atrasada ou errada, nem por danos decorrentes.
+
+Os lembretes de renovação de impostos, seguro, vistoria e carteira de motorista usam as datas de vencimento que você informa. Confira-as nos seus documentos e com o órgão ou a seguradora que os emitiu. O Motoor não é responsável por multas, cobertura vencida ou outras penalidades decorrentes de uma renovação esquecida ou atrasada.
 
 ## Uso aceitável
 
