@@ -78,6 +78,13 @@ lede: Answers to common questions, and a direct line to the person who makes Mot
 </details>
 
 <details class="mt-faq">
+<summary>Can I attach receipts or photos to logs and reminders?</summary>
+<div>
+<p>Yes, optionally. When you log or edit a fuel, service or cost entry, or add or edit a reminder, tap <strong>Take photo</strong> or <strong>Attach file</strong> to keep a receipt, invoice, policy or licence photo with it (images or PDF, up to 10 MB each). Free keeps 1 file per entry or reminder, and Premium up to 5. Files are saved on your phone when you save the form and upload once you’re online.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Does Motoor work offline?</summary>
 <div>
 <p>Yes. Your logbook is stored on your phone, so you can log fuel, services and costs, see your history and get reminders without a connection. Changes back up automatically when you’re online again. Signing in, scanning receipts, sharing and transferring a vehicle need a connection.</p>

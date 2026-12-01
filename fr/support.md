@@ -80,6 +80,13 @@ description: Les réponses aux questions fréquentes, et une ligne directe avec 
 </details>
 
 <details class="mt-faq">
+<summary>Puis-je joindre des reçus ou des photos aux entrées et aux rappels ?</summary>
+<div>
+<p>Oui, si vous le souhaitez. Quand vous saisissez ou modifiez une entrée de carburant, d’entretien ou de dépense, ou quand vous ajoutez ou modifiez un rappel, touchez <strong>Prendre une photo</strong> ou <strong>Joindre un fichier</strong> pour y garder un reçu, une facture, une attestation d’assurance ou une photo du permis (images ou PDF, jusqu’à 10 Mo chacun). Free comprend 1 fichier par entrée ou rappel, Premium jusqu’à 5. Les fichiers sont conservés sur votre téléphone à l’enregistrement et envoyés dès que vous êtes en ligne.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Motoor fonctionne-t-il hors ligne ?</summary>
 <div>
 <p>Oui. Votre carnet est stocké sur votre téléphone : vous pouvez enregistrer vos pleins, entretiens et dépenses, consulter votre historique et recevoir des rappels sans connexion. Les modifications sont sauvegardées automatiquement dès que vous êtes de nouveau en ligne. La connexion au compte, le scan des tickets, ainsi que le partage et le transfert d’un véhicule nécessitent une connexion.</p>

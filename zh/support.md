@@ -80,6 +80,13 @@ description: 常见问题解答，以及直接联系 Motoor 开发者的渠道�
 </details>
 
 <details class="mt-faq">
+<summary>可以给记录和提醒添加收据或照片吗？</summary>
+<div>
+<p>可以，按需添加。记录或编辑加油、保养或费用条目时，或添加、编辑提醒时，点按<strong>拍照</strong>或<strong>添加文件</strong>，即可把收据、发票、保单或驾照照片一起保存（图片或 PDF，每个最大 10 MB）。Free 每条记录或提醒可添加 1 个文件，Premium 最多 5 个。保存表单时文件会存到手机上，联网后自动上传。</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Motoor 可以离线使用吗？</summary>
 <div>
 <p>可以。你的记录本存储在手机上，因此无需联网即可记录加油、保养和费用，查看历史并接收提醒。重新联网后，更改会自动备份。登录、扫描收据、分享和转让车辆需要联网。</p>

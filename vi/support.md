@@ -80,6 +80,13 @@ description: "Giải đáp các câu hỏi thường gặp, và kênh liên hệ
 </details>
 
 <details class="mt-faq">
+<summary>Tôi có thể đính kèm hóa đơn hoặc ảnh vào mục ghi và nhắc nhở không?</summary>
+<div>
+<p>Có, tùy bạn. Khi ghi hoặc sửa một mục đổ xăng, bảo dưỡng hay chi phí, hoặc khi thêm hay sửa một nhắc nhở, hãy chạm <strong>Chụp ảnh</strong> hoặc <strong>Đính kèm tệp</strong> để lưu kèm hóa đơn, phiếu thanh toán, hợp đồng bảo hiểm hay ảnh bằng lái (ảnh hoặc PDF, mỗi tệp tối đa 10 MB). Free có 1 tệp cho mỗi mục ghi hoặc nhắc nhở, Premium tối đa 5 tệp. Tệp được lưu trên điện thoại khi bạn lưu biểu mẫu và tải lên khi bạn có mạng.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Motoor có dùng được khi ngoại tuyến không?</summary>
 <div>
 <p>Có. Sổ theo dõi được lưu trên điện thoại, nên bạn có thể ghi nhiên liệu, bảo dưỡng và chi phí, xem lịch sử và nhận nhắc nhở mà không cần kết nối. Các thay đổi sẽ tự động được sao lưu khi bạn trực tuyến trở lại. Việc đăng nhập, quét hóa đơn, chia sẻ và chuyển nhượng xe cần có kết nối.</p>

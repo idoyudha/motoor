@@ -80,6 +80,13 @@ description: "Sık sorulan soruların yanıtları ve Motoor’u yapan kişiye do
 </details>
 
 <details class="mt-faq">
+<summary>Kayıtlara ve hatırlatıcılara fiş veya fotoğraf ekleyebilir miyim?</summary>
+<div>
+<p>Evet, isterseniz. Yakıt, bakım veya masraf kaydı eklerken ya da düzenlerken, veya bir hatırlatıcı eklerken ya da düzenlerken <strong>Fotoğraf çek</strong> veya <strong>Dosya ekle</strong>'ye dokunarak fiş, fatura, poliçe ya da ehliyet fotoğrafını onunla birlikte saklayabilirsiniz (görsel veya PDF, her biri en fazla 10 MB). Free kayıt veya hatırlatıcı başına 1 dosya, Premium 5'e kadar dosya sunar. Dosyalar formu kaydettiğinizde telefonunuzda saklanır ve çevrimiçi olduğunuzda yüklenir.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Motoor çevrimdışı çalışır mı?</summary>
 <div>
 <p>Evet. Bakım defteriniz telefonunuzda saklandığı için bağlantı olmadan yakıt, bakım ve masraf kaydedebilir, geçmişinizi görebilir ve hatırlatıcı alabilirsiniz. Değişiklikler yeniden çevrimiçi olduğunuzda otomatik olarak yedeklenir. Giriş yapmak, fiş taramak, bir aracı paylaşmak ve devretmek için bağlantı gerekir.</p>

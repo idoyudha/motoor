@@ -4,7 +4,7 @@ title: Điều khoản và điều kiện
 permalink: /vi/terms/
 ref: /terms/
 lang: vi
-updated: 2026-11-28
+updated: 2026-12-01
 lede: "Các quy tắc sử dụng Motoor, những gì có trong Premium, và những gì chúng tôi chịu và không chịu trách nhiệm."
 description: "Các quy tắc sử dụng Motoor, những gì có trong Premium, và những gì chúng tôi chịu và không chịu trách nhiệm."
 ---
@@ -37,7 +37,7 @@ Bạn đăng nhập bằng Google, bằng Apple trên iOS, hoặc bằng email v
 
 **Premium** bỏ giới hạn số phương tiện và thêm các tính năng như lời nhắc bảo dưỡng và lời nhắc khác của riêng bạn, quét hóa đơn, chia sẻ lịch sử xe và chuyển nhượng xe. Giá **1,30 US$ mỗi tháng** hoặc **10,80 US$ mỗi năm**. Giá được cố định bằng đô la Mỹ; cửa hàng có thể hiển thị bằng đơn vị tiền tệ địa phương và cộng thêm thuế địa phương.
 
-**Giới hạn tệp.** Free có 1 ảnh và 1 giấy tờ cho mỗi xe, cùng 1 tệp đính kèm cho mỗi mục ghi. Premium có 10 ảnh và 10 giấy tờ cho mỗi xe, cùng 5 tệp đính kèm cho mỗi mục ghi. Mỗi tệp tối đa 10 MB.
+**Giới hạn tệp.** Free có 1 ảnh và 1 giấy tờ cho mỗi xe, cùng 1 tệp đính kèm cho mỗi mục ghi hoặc nhắc nhở. Premium có 10 ảnh và 10 giấy tờ cho mỗi xe, cùng 5 tệp đính kèm cho mỗi mục ghi hoặc nhắc nhở. Mỗi tệp tối đa 10 MB.
 
 - Premium được thanh toán qua **Google Play** hoặc **App Store** và tự động gia hạn theo điều khoản của họ, cho đến khi bạn hủy.
 - Bạn có thể hủy bất cứ lúc nào trong cửa hàng. Premium vẫn hoạt động đến hết kỳ bạn đã thanh toán.

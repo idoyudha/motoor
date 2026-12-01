@@ -80,6 +80,13 @@ description: Antworten auf häufige Fragen und ein direkter Draht zu der Person,
 </details>
 
 <details class="mt-faq">
+<summary>Kann ich Belege oder Fotos an Einträge und Erinnerungen anhängen?</summary>
+<div>
+<p>Ja, optional. Wenn du einen Tank-, Wartungs- oder Kosteneintrag erfasst oder bearbeitest oder eine Erinnerung hinzufügst oder bearbeitest, tippe auf <strong>Foto aufnehmen</strong> oder <strong>Datei anhängen</strong>, um einen Beleg, eine Rechnung, eine Police oder ein Foto des Führerscheins dazu abzulegen (Bilder oder PDF, je bis zu 10 MB). Free umfasst 1 Datei pro Eintrag oder Erinnerung, Premium bis zu 5. Die Dateien werden beim Speichern auf deinem Handy abgelegt und hochgeladen, sobald du online bist.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Funktioniert Motoor offline?</summary>
 <div>
 <p>Ja. Ihr Logbuch ist auf Ihrem Handy gespeichert, sodass Sie ohne Verbindung Tankfüllungen, Wartungen und Kosten eintragen, Ihren Verlauf ansehen und Erinnerungen erhalten können. Änderungen werden automatisch gesichert, sobald Sie wieder online sind. Für die Anmeldung, das Scannen von Belegen sowie das Teilen und Übertragen eines Fahrzeugs ist eine Verbindung nötig.</p>

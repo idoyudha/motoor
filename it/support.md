@@ -80,6 +80,13 @@ description: Risposte alle domande più comuni e un contatto diretto con la pers
 </details>
 
 <details class="mt-faq">
+<summary>Posso allegare ricevute o foto a registrazioni e promemoria?</summary>
+<div>
+<p>Sì, se vuoi. Quando registri o modifichi un rifornimento, un intervento o una spesa, oppure aggiungi o modifichi un promemoria, tocca <strong>Scatta foto</strong> o <strong>Allega file</strong> per conservare con esso una ricevuta, una fattura, una polizza o la foto della patente (immagini o PDF, fino a 10 MB ciascuno). Free include 1 file per registrazione o promemoria, Premium fino a 5. I file restano sul telefono quando salvi il modulo e vengono caricati appena sei online.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Motoor funziona offline?</summary>
 <div>
 <p>Sì. Il tuo libretto è memorizzato sul telefono, quindi puoi registrare rifornimenti, interventi e spese, consultare lo storico e ricevere promemoria senza connessione. Le modifiche vengono salvate automaticamente quando torni online. L’accesso, la scansione degli scontrini, la condivisione e il trasferimento di un veicolo richiedono una connessione.</p>

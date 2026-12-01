@@ -80,6 +80,13 @@ description: Respuestas a preguntas frecuentes y una línea directa con la perso
 </details>
 
 <details class="mt-faq">
+<summary>¿Puedo adjuntar recibos o fotos a entradas y recordatorios?</summary>
+<div>
+<p>Sí, de forma opcional. Al registrar o editar una entrada de combustible, mantenimiento o gasto, o al añadir o editar un recordatorio, toca <strong>Hacer foto</strong> o <strong>Adjuntar archivo</strong> para guardar con ella un recibo, una factura, una póliza o una foto de la licencia (imágenes o PDF, hasta 10 MB cada uno). Free incluye 1 archivo por entrada o recordatorio, y Premium hasta 5. Los archivos se guardan en tu teléfono al guardar el formulario y se suben cuando tienes conexión.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>¿Motoor funciona sin conexión?</summary>
 <div>
 <p>Sí. Tu registro se guarda en tu teléfono, así que puedes registrar combustible, servicios y gastos, ver tu historial y recibir recordatorios sin conexión. Los cambios se respaldan automáticamente cuando vuelves a estar en línea. Iniciar sesión, escanear recibos, compartir y transferir un vehículo requieren conexión.</p>

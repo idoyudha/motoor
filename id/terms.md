@@ -4,7 +4,7 @@ title: Syarat dan Ketentuan
 permalink: /id/terms/
 ref: /terms/
 lang: id
-updated: 2026-11-28
+updated: 2026-12-01
 lede: "Aturan penggunaan Motoor, apa saja yang termasuk dalam Premium, serta apa yang menjadi dan tidak menjadi tanggung jawab kami."
 description: "Aturan penggunaan Motoor, apa saja yang termasuk dalam Premium, serta apa yang menjadi dan tidak menjadi tanggung jawab kami."
 ---
@@ -37,7 +37,7 @@ Anda masuk dengan Google, dengan Apple di iOS, atau dengan email dan kata sandi.
 
 **Premium** menghapus batas jumlah kendaraan dan menambahkan fitur seperti pengingat servis dan pengingat lain buatan Anda sendiri, pindai struk, berbagi riwayat kendaraan, dan memindahkan kendaraan. Harganya **US$1,30 per bulan** atau **US$10,80 per tahun**. Harga ditetapkan dalam dolar AS; toko dapat menampilkannya dalam mata uang lokal dan menambahkan pajak setempat.
 
-**Batas file.** Free menyediakan 1 foto dan 1 dokumen per kendaraan, serta 1 lampiran per catatan. Premium menyediakan 10 foto dan 10 dokumen per kendaraan, serta 5 lampiran per catatan. Ukuran tiap file maksimal 10 MB.
+**Batas file.** Free menyediakan 1 foto dan 1 dokumen per kendaraan, serta 1 lampiran per catatan atau pengingat. Premium menyediakan 10 foto dan 10 dokumen per kendaraan, serta 5 lampiran per catatan atau pengingat. Ukuran tiap file maksimal 10 MB.
 
 - Premium ditagih oleh **Google Play** atau **App Store** dan diperpanjang otomatis sesuai ketentuan mereka, sampai Anda membatalkannya.
 - Anda dapat membatalkan kapan saja di toko. Premium tetap aktif sampai akhir periode yang sudah Anda bayar.

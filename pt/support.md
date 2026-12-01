@@ -80,6 +80,13 @@ description: Respostas para dúvidas comuns e um canal direto com a pessoa que f
 </details>
 
 <details class="mt-faq">
+<summary>Posso anexar recibos ou fotos a registros e lembretes?</summary>
+<div>
+<p>Sim, se quiser. Ao registrar ou editar um abastecimento, uma manutenção ou um gasto, ou ao adicionar ou editar um lembrete, toque em <strong>Tirar foto</strong> ou <strong>Anexar arquivo</strong> para guardar junto um recibo, uma nota fiscal, uma apólice ou a foto da CNH (imagens ou PDF, até 10 MB cada). O Free inclui 1 arquivo por registro ou lembrete, e o Premium até 5. Os arquivos ficam no seu celular quando você salva o formulário e são enviados assim que você estiver online.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>O Motoor funciona offline?</summary>
 <div>
 <p>Sim. Seu registro fica armazenado no celular, então você pode registrar combustível, serviços e gastos, ver seu histórico e receber lembretes sem conexão. As alterações têm backup automático quando você fica online de novo. Entrar na conta, escanear comprovantes, compartilhar e transferir um veículo exigem conexão.</p>

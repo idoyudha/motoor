@@ -80,6 +80,13 @@ description: "Jawaban atas pertanyaan umum, dan jalur langsung ke orang yang mem
 </details>
 
 <details class="mt-faq">
+<summary>Bisakah saya melampirkan struk atau foto ke catatan dan pengingat?</summary>
+<div>
+<p>Bisa, dan tidak wajib. Saat mencatat atau mengubah catatan bensin, servis, atau biaya, atau saat menambah atau mengubah pengingat, ketuk <strong>Ambil foto</strong> atau <strong>Lampirkan file</strong> untuk menyimpan struk, nota, polis, atau foto SIM bersamanya (gambar atau PDF, maksimal 10 MB per file). Free menyediakan 1 file per catatan atau pengingat, dan Premium hingga 5. File disimpan di ponsel Anda saat formulir disimpan dan diunggah saat Anda online.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Apakah Motoor bisa dipakai offline?</summary>
 <div>
 <p>Ya. Buku catatan Anda disimpan di ponsel, jadi Anda dapat mencatat bahan bakar, servis, dan biaya, melihat riwayat, dan menerima pengingat tanpa koneksi. Perubahan dicadangkan secara otomatis saat Anda kembali online. Masuk, memindai struk, berbagi, dan memindahkan kendaraan memerlukan koneksi.</p>

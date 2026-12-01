@@ -3,7 +3,7 @@ layout: page
 title: Terms and Conditions
 permalink: /terms/
 ref: /terms/
-updated: 2026-11-28
+updated: 2026-12-01
 lede: The rules for using Motoor, what Premium includes, and what we are and aren’t responsible for.
 ---
 {% assign p = site.privacy %}
@@ -38,7 +38,7 @@ You sign in with Google, with Apple on iOS, or with your email and a password. A
 
 **Premium** removes the vehicle limit and adds features such as your own service and other reminders, receipt scanning, sharing a vehicle’s history and transferring a vehicle. It costs **US$1.30 per month** or **US$10.80 per year**. Prices are fixed in US dollars; the store may show them in your local currency and add local taxes.
 
-**File limits.** Free holds 1 photo and 1 document per vehicle, and 1 attachment per log entry. Premium holds 10 photos and 10 documents per vehicle, and 5 attachments per log entry. Each file can be up to 10 MB.
+**File limits.** Free holds 1 photo and 1 document per vehicle, and 1 attachment per log entry or reminder. Premium holds 10 photos and 10 documents per vehicle, and 5 attachments per log entry or reminder. Each file can be up to 10 MB.
 
 - Premium is billed by **Google Play** or the **App Store** and renews automatically under their terms, until you cancel.
 - You can cancel at any time in the store. Premium stays active until the end of the period you have paid for.

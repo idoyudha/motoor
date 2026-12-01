@@ -4,7 +4,7 @@ title: Conditions générales
 permalink: /fr/terms/
 ref: /terms/
 lang: fr
-updated: 2026-11-28
+updated: 2026-12-01
 lede: "Les règles d’utilisation de Motoor, ce que comprend Premium, et ce dont nous sommes responsables ou non."
 description: "Les règles d’utilisation de Motoor, ce que comprend Premium, et ce dont nous sommes responsables ou non."
 ---
@@ -37,7 +37,7 @@ Vous vous connectez avec Google, avec Apple sur iOS, ou avec votre e-mail et un 
 
 **Premium** supprime la limite de véhicules et ajoute des fonctions comme vos propres rappels d’entretien et autres, la numérisation des tickets, le partage de l’historique d’un véhicule et le transfert d’un véhicule. Il coûte **1,30 US$ par mois** ou **10,80 US$ par an**. Les prix sont fixés en dollars américains ; le store peut les afficher dans votre devise et ajouter les taxes locales.
 
-**Limites de fichiers.** Free comprend 1 photo et 1 document par véhicule, et 1 pièce jointe par entrée. Premium comprend 10 photos et 10 documents par véhicule, et 5 pièces jointes par entrée. Chaque fichier peut peser jusqu’à 10 Mo.
+**Limites de fichiers.** Free comprend 1 photo et 1 document par véhicule, et 1 pièce jointe par entrée ou rappel. Premium comprend 10 photos et 10 documents par véhicule, et 5 pièces jointes par entrée ou rappel. Chaque fichier peut peser jusqu’à 10 Mo.
 
 - Premium est facturé par **Google Play** ou l’**App Store** et se renouvelle automatiquement selon leurs conditions, jusqu’à ce que vous le résiliiez.
 - Vous pouvez résilier à tout moment dans le store. Premium reste actif jusqu’à la fin de la période payée.

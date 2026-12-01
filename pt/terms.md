@@ -4,7 +4,7 @@ title: Termos e condições
 permalink: /pt/terms/
 ref: /terms/
 lang: pt
-updated: 2026-11-28
+updated: 2026-12-01
 lede: "As regras para usar o Motoor, o que o Premium inclui e pelo que somos e não somos responsáveis."
 description: "As regras para usar o Motoor, o que o Premium inclui e pelo que somos e não somos responsáveis."
 ---
@@ -37,7 +37,7 @@ O **Free** oferece um diário completo para um veículo ativo: combustível e re
 
 O **Premium** remove o limite de veículos e adiciona recursos como lembretes de manutenção e outros personalizados, leitura de recibos, compartilhamento do histórico de um veículo e transferência de um veículo. Custa **US$ 1,30 por mês** ou **US$ 10,80 por ano**. Os preços são fixados em dólares americanos; a loja pode exibi-los na sua moeda e adicionar impostos locais.
 
-**Limites de arquivos.** O Free inclui 1 foto e 1 documento por veículo, e 1 anexo por registro. O Premium inclui 10 fotos e 10 documentos por veículo, e 5 anexos por registro. Cada arquivo pode ter até 10 MB.
+**Limites de arquivos.** O Free inclui 1 foto e 1 documento por veículo, e 1 anexo por registro ou lembrete. O Premium inclui 10 fotos e 10 documentos por veículo, e 5 anexos por registro ou lembrete. Cada arquivo pode ter até 10 MB.
 
 - O Premium é cobrado pelo **Google Play** ou pela **App Store** e renova automaticamente conforme as regras deles, até você cancelar.
 - Você pode cancelar a qualquer momento na loja. O Premium continua ativo até o fim do período já pago.

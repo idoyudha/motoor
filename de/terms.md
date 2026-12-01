@@ -4,7 +4,7 @@ title: Allgemeine Geschäftsbedingungen
 permalink: /de/terms/
 ref: /terms/
 lang: de
-updated: 2026-11-28
+updated: 2026-12-01
 lede: "Die Regeln für die Nutzung von Motoor, was Premium umfasst und wofür wir verantwortlich sind und wofür nicht."
 description: "Die Regeln für die Nutzung von Motoor, was Premium umfasst und wofür wir verantwortlich sind und wofür nicht."
 ---
@@ -37,7 +37,7 @@ Sie melden sich mit Google an, unter iOS auch mit Apple, oder mit Ihrer E-Mail-A
 
 **Premium** hebt die Fahrzeuggrenze auf und bietet zusätzliche Funktionen wie eigene Wartungs- und sonstige Erinnerungen, das Scannen von Belegen, das Teilen des Fahrzeugverlaufs und die Übertragung eines Fahrzeugs. Es kostet **1,30 US$ pro Monat** oder **10,80 US$ pro Jahr**. Die Preise sind in US-Dollar festgelegt; der Store kann sie in Ihrer Landeswährung anzeigen und lokale Steuern hinzufügen.
 
-**Dateilimits.** Free umfasst 1 Foto und 1 Dokument pro Fahrzeug sowie 1 Anhang pro Eintrag. Premium umfasst 10 Fotos und 10 Dokumente pro Fahrzeug sowie 5 Anhänge pro Eintrag. Jede Datei darf bis zu 10 MB groß sein.
+**Dateilimits.** Free umfasst 1 Foto und 1 Dokument pro Fahrzeug sowie 1 Anhang pro Eintrag oder Erinnerung. Premium umfasst 10 Fotos und 10 Dokumente pro Fahrzeug sowie 5 Anhänge pro Eintrag oder Erinnerung. Jede Datei darf bis zu 10 MB groß sein.
 
 - Premium wird über **Google Play** oder den **App Store** abgerechnet und verlängert sich nach deren Bedingungen automatisch, bis Sie kündigen.
 - Sie können jederzeit im Store kündigen. Premium bleibt bis zum Ende des bezahlten Zeitraums aktiv.

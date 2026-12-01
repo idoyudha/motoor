@@ -4,7 +4,7 @@ title: Şartlar ve Koşullar
 permalink: /tr/terms/
 ref: /terms/
 lang: tr
-updated: 2026-11-28
+updated: 2026-12-01
 lede: "Motoor’u kullanma kuralları, Premium’un neleri kapsadığı ve nelerden sorumlu olup olmadığımız."
 description: "Motoor’u kullanma kuralları, Premium’un neleri kapsadığı ve nelerden sorumlu olup olmadığımız."
 ---
@@ -37,7 +37,7 @@ Google ile, iOS’ta Apple ile ya da e-postanız ve bir şifreyle giriş yapars�
 
 **Premium**, araç sınırını kaldırır ve kendi bakım ve diğer hatırlatıcılarınız, fiş tarama, araç geçmişini paylaşma ve araç devretme gibi özellikler ekler. Fiyatı **aylık 1,30 ABD doları** veya **yıllık 10,80 ABD doları**dır. Fiyatlar ABD doları olarak sabittir; mağaza bunları yerel para biriminizde gösterebilir ve yerel vergileri ekleyebilir.
 
-**Dosya sınırları.** Free araç başına 1 fotoğraf ve 1 belge, kayıt başına 1 ek sunar. Premium araç başına 10 fotoğraf ve 10 belge, kayıt başına 5 ek sunar. Her dosya en fazla 10 MB olabilir.
+**Dosya sınırları.** Free araç başına 1 fotoğraf ve 1 belge, kayıt veya hatırlatıcı başına 1 ek sunar. Premium araç başına 10 fotoğraf ve 10 belge, kayıt veya hatırlatıcı başına 5 ek sunar. Her dosya en fazla 10 MB olabilir.
 
 - Premium, **Google Play** veya **App Store** tarafından faturalandırılır ve siz iptal edene kadar onların koşullarına göre otomatik olarak yenilenir.
 - Dilediğiniz zaman mağazadan iptal edebilirsiniz. Premium, ödediğiniz dönemin sonuna kadar etkin kalır.

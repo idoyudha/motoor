@@ -19,6 +19,7 @@ Motoor menyimpan catatan bahan bakar, servis, dan biaya untuk mobil, sepeda moto
 - **Catat bahan bakar atau pengisian daya, servis, dan biaya** dengan beberapa ketukan. Motoor menghitung konsumsi dan biaya sebenarnya dari setiap kendaraan.
 - **Dapatkan pengingat berdasarkan jarak atau waktu**, mana yang lebih dulu, sehingga Anda tahu apa yang sudah lewat waktunya, apa yang segera jatuh tempo, dan apa yang masih bisa menunggu.
 - **Jangan lewatkan perpanjangan.** Pengingat pajak kendaraan, asuransi, uji KIR, dan SIM berbunyi sebelum tanggal jatuh temponya, gratis di semua paket.
+- **Simpan bukti bersama catatannya.** Lampirkan foto struk, nota, atau polis ke catatan atau pengingat mana pun. Tidak wajib, dan file ikut dicadangkan bersama buku catatan Anda.
 
 ## Yang kami yakini
 
