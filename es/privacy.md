@@ -113,7 +113,7 @@ Los servicios de Firebase los opera Google y pueden procesar datos fuera de Indo
 | Notificaciones | Para recordarte cuándo toca un servicio o una renovación | Los recordatorios se siguen mostrando dentro de la app |
 | Cámara | Para fotografiar recibos y vehículos | Puedes elegir fotos o archivos existentes |
 | Fotos y archivos | Para adjuntar una foto o un PDF que ya tienes | Puedes usar la cámara en su lugar |
-| Calendario (Android, solo si activas la sincronización con el calendario) | Para añadir las fechas de vencimiento de impuestos, seguro, inspección y licencia a un calendario de tu teléfono | Las renovaciones te siguen avisando dentro de la app |
+| Calendario (solo si activas la sincronización con el calendario) | Para añadir las fechas de vencimiento de impuestos, seguro, inspección y licencia a un calendario de tu teléfono | Las renovaciones te siguen avisando dentro de la app |
 
 Si activas la sincronización con el calendario, Motoor añade un evento por cada renovación al calendario que elijas, solo con el tipo de renovación, el nombre del vehículo, la fecha de vencimiento y un enlace para volver a la app. Nunca se añaden tu aseguradora, tu número de póliza ni tus archivos. Ese calendario lo gestiona tu teléfono o la cuenta a la que pertenece (por ejemplo, Google), según la política de privacidad de ese proveedor; Motoor no lee tus otros eventos ni envía nada sobre tu calendario a nuestro servidor.
 

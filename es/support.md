@@ -49,7 +49,7 @@ description: Respuestas a preguntas frecuentes y una línea directa con la perso
 <details class="mt-faq">
 <summary>¿Puede Motoor añadir mis fechas de renovación a mi calendario?</summary>
 <div>
-<p>Sí, en Android y en todos los planes. Abre <strong>Ajustes → Añadir renovaciones al calendario</strong>, permite el acceso al calendario y elige uno. Si eliges el calendario de tu cuenta de Google, las fechas también aparecen en Google Calendar en tus otros dispositivos. Motoor añade un evento de todo el día por cada renovación de impuestos, seguro, inspección, licencia de conducir y otras, y lo mueve cuando pagas o renuevas. Los eventos no tienen alerta propia, porque Motoor ya te avisa. Los recordatorios de mantenimiento no se añaden, ya que dependen de cuánto conduces y no de una fecha fija. Para quitar los eventos, desactiva el interruptor y elige <strong>Quitar</strong>.</p>
+<p>Sí, en todos los planes. Abre <strong>Ajustes → Añadir renovaciones al calendario</strong>, permite el acceso al calendario y elige uno. En iPhone, permite el acceso total a los calendarios para que Motoor pueda mover y quitar sus eventos. Si eliges el calendario de tu cuenta de Google, las fechas también aparecen en Google Calendar en tus otros dispositivos. Motoor añade un evento de todo el día por cada renovación de impuestos, seguro, inspección, licencia de conducir y otras, y lo mueve cuando pagas o renuevas. Los eventos no tienen alerta propia, porque Motoor ya te avisa. Los recordatorios de mantenimiento no se añaden, ya que dependen de cuánto conduces y no de una fecha fija. Para quitar los eventos, desactiva el interruptor y elige <strong>Quitar</strong>.</p>
 </div>
 </details>
 

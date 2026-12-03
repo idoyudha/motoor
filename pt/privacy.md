@@ -113,7 +113,7 @@ Os serviços do Firebase são operados pelo Google e podem processar dados fora 
 | Notificações | Para lembrar você quando um serviço ou uma renovação estiver próximo | Os lembretes continuam aparecendo dentro do app |
 | Câmera | Para fotografar comprovantes e veículos | Você pode escolher fotos ou arquivos existentes |
 | Fotos e arquivos | Para anexar uma foto ou PDF que você já tem | Você pode usar a câmera |
-| Agenda (Android, só se você ativar a sincronização com a agenda) | Para adicionar os vencimentos de impostos, seguro, vistoria e CNH a uma agenda do seu celular | As renovações continuam lembrando você dentro do app |
+| Agenda (só se você ativar a sincronização com a agenda) | Para adicionar os vencimentos de impostos, seguro, vistoria e CNH a uma agenda do seu celular | As renovações continuam lembrando você dentro do app |
 
 Se você ativar a sincronização com a agenda, o Motoor adiciona um evento por renovação à agenda que você escolher, só com o tipo de renovação, o nome do veículo, a data de vencimento e um link de volta para o app. Sua seguradora, o número da apólice e seus arquivos nunca são adicionados. Essa agenda é gerenciada pelo seu celular ou pela conta a que pertence (por exemplo, Google), conforme a política de privacidade desse provedor; o Motoor não lê seus outros eventos e não envia nada sobre sua agenda para o nosso servidor.
 

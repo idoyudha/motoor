@@ -49,7 +49,7 @@ description: Respostas para dúvidas comuns e um canal direto com a pessoa que f
 <details class="mt-faq">
 <summary>O Motoor pode adicionar minhas datas de renovação à minha agenda?</summary>
 <div>
-<p>Sim, no Android e em todos os planos. Abra <strong>Configurações → Adicionar renovações à agenda</strong>, permita o acesso à agenda e escolha uma. Se você escolher a agenda da sua conta Google, as datas também aparecem no Google Agenda nos seus outros dispositivos. O Motoor adiciona um evento de dia inteiro para cada renovação de impostos, seguro, vistoria, CNH e outras, e o move quando você paga ou renova. Os eventos não têm alerta próprio, porque o Motoor já lembra você. Lembretes de manutenção não são adicionados, já que dependem de quanto você roda, e não de uma data fixa. Para tirar os eventos, desative a chave e escolha <strong>Remover</strong>.</p>
+<p>Sim, em todos os planos. Abra <strong>Configurações → Adicionar renovações à agenda</strong>, permita o acesso à agenda e escolha uma. No iPhone, permita o acesso total aos calendários para que o Motoor possa mover e remover seus eventos. Se você escolher a agenda da sua conta Google, as datas também aparecem no Google Agenda nos seus outros dispositivos. O Motoor adiciona um evento de dia inteiro para cada renovação de impostos, seguro, vistoria, CNH e outras, e o move quando você paga ou renova. Os eventos não têm alerta próprio, porque o Motoor já lembra você. Lembretes de manutenção não são adicionados, já que dependem de quanto você roda, e não de uma data fixa. Para tirar os eventos, desative a chave e escolha <strong>Remover</strong>.</p>
 </div>
 </details>
 

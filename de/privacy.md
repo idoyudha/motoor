@@ -113,7 +113,7 @@ Firebase-Dienste werden von Google betrieben und können Daten außerhalb Indone
 | Benachrichtigungen | Um Sie an fällige Wartungen und Verlängerungen zu erinnern | Erinnerungen erscheinen weiterhin in der App |
 | Kamera | Um Belege und Fahrzeuge zu fotografieren | Sie können stattdessen vorhandene Fotos oder Dateien auswählen |
 | Fotos und Dateien | Um ein vorhandenes Foto oder PDF anzuhängen | Sie können stattdessen die Kamera verwenden |
-| Kalender (Android, nur wenn Sie die Kalendersynchronisierung aktivieren) | Um Fälligkeitstermine für Steuer, Versicherung, Hauptuntersuchung und Führerschein in einen Kalender auf Ihrem Handy einzutragen | Verlängerungen erinnern Sie weiterhin in der App |
+| Kalender (nur wenn Sie die Kalendersynchronisierung aktivieren) | Um Fälligkeitstermine für Steuer, Versicherung, Hauptuntersuchung und Führerschein in einen Kalender auf Ihrem Handy einzutragen | Verlängerungen erinnern Sie weiterhin in der App |
 
 Wenn Sie die Kalendersynchronisierung aktivieren, trägt Motoor für jede Verlängerung einen Termin in den von Ihnen gewählten Kalender ein, nur mit der Art der Verlängerung, dem Fahrzeugnamen, dem Fälligkeitsdatum und einem Link zurück zur App. Versicherer, Policennummer und Dateien werden nie eingetragen. Dieser Kalender wird von Ihrem Handy oder dem Konto, zu dem er gehört (zum Beispiel Google), nach den Datenschutzbestimmungen dieses Anbieters verwaltet; Motoor liest Ihre anderen Termine nicht und sendet nichts über Ihren Kalender an unseren Server.
 

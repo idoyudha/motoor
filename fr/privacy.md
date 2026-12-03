@@ -113,7 +113,7 @@ Les services Firebase sont exploités par Google et peuvent traiter des données
 | Notifications | Pour vous rappeler qu’un entretien ou un renouvellement arrive à échéance | Les rappels restent visibles dans l’application |
 | Appareil photo | Pour photographier les tickets et les véhicules | Vous pouvez plutôt choisir des photos ou fichiers existants |
 | Photos et fichiers | Pour joindre une photo ou un PDF que vous avez déjà | Vous pouvez plutôt utiliser l’appareil photo |
-| Agenda (Android, uniquement si vous activez la synchronisation avec l’agenda) | Pour ajouter les échéances de taxe, d’assurance, de contrôle technique et de permis à un agenda de votre téléphone | Les renouvellements continuent de vous être rappelés dans l’application |
+| Agenda (uniquement si vous activez la synchronisation avec l’agenda) | Pour ajouter les échéances de taxe, d’assurance, de contrôle technique et de permis à un agenda de votre téléphone | Les renouvellements continuent de vous être rappelés dans l’application |
 
 Si vous activez la synchronisation avec l’agenda, Motoor ajoute un événement par renouvellement dans l’agenda que vous choisissez, avec uniquement le type de renouvellement, le nom du véhicule, la date d’échéance et un lien vers l’application. Votre assureur, votre numéro de contrat et vos fichiers ne sont jamais ajoutés. Cet agenda est géré par votre téléphone ou le compte auquel il appartient (par exemple Google), selon la politique de confidentialité de ce fournisseur ; Motoor ne lit pas vos autres événements et n’envoie rien sur votre agenda à notre serveur.
 

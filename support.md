@@ -47,7 +47,7 @@ lede: Answers to common questions, and a direct line to the person who makes Mot
 <details class="mt-faq">
 <summary>Can Motoor add my renewal dates to my calendar?</summary>
 <div>
-<p>Yes, on Android and on every plan. Open <strong>Settings → Add renewals to calendar</strong>, allow calendar access, and pick a calendar. If you pick your Google account’s calendar, the dates also appear in Google Calendar on your other devices. Motoor adds one all-day event for each tax, insurance, inspection, driving licence and other renewal, and moves it when you pay or renew. The events have no alert of their own, because Motoor already reminds you. Service reminders aren’t added, since they depend on how far you drive rather than a fixed date. To take the events out again, turn the switch off and choose <strong>Remove</strong>.</p>
+<p>Yes, on every plan. Open <strong>Settings → Add renewals to calendar</strong>, allow calendar access, and pick a calendar. On iPhone, allow full access to calendars so Motoor can move and remove its events. If you pick your Google account’s calendar, the dates also appear in Google Calendar on your other devices. Motoor adds one all-day event for each tax, insurance, inspection, driving licence and other renewal, and moves it when you pay or renew. The events have no alert of their own, because Motoor already reminds you. Service reminders aren’t added, since they depend on how far you drive rather than a fixed date. To take the events out again, turn the switch off and choose <strong>Remove</strong>.</p>
 </div>
 </details>
 

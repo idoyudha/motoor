@@ -109,7 +109,7 @@ Firebase services are run by Google and may process data outside Indonesia. Exch
 | Notifications | To remind you when a service or renewal is due | Reminders still show inside the app |
 | Camera | To photograph receipts and vehicles | You can choose existing photos or files instead |
 | Photos and files | To attach a photo or PDF you already have | You can use the camera instead |
-| Calendar (Android, only if you turn on calendar sync) | To add tax, insurance, inspection and licence due dates to a calendar on your phone | Renewals still remind you inside the app |
+| Calendar (only if you turn on calendar sync) | To add tax, insurance, inspection and licence due dates to a calendar on your phone | Renewals still remind you inside the app |
 
 If you turn on calendar sync, Motoor adds one event per renewal to the calendar you choose, with only the renewal type, the vehicle name, the due date and a link back to the app. Your insurer, policy number and files are never added. That calendar is handled by your phone or the account it belongs to (for example Google), under that provider’s privacy policy; Motoor doesn’t read your other events and sends nothing about your calendar to our server.
 
