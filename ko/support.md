@@ -47,6 +47,13 @@ description: 자주 묻는 질문에 대한 답변과 Motoor 개발자에게 직
 </details>
 
 <details class="mt-faq">
+<summary>Motoor가 갱신 날짜를 내 캘린더에 추가할 수 있나요?</summary>
+<div>
+<p>네, Android에서 모든 요금제로 가능합니다. <strong>설정 → 캘린더에 갱신 추가</strong>를 열고 캘린더 접근을 허용한 다음 캘린더를 선택하세요. Google 계정의 캘린더를 선택하면 다른 기기의 Google 캘린더에도 날짜가 표시됩니다. Motoor는 세금, 보험, 검사, 운전면허 및 기타 갱신마다 종일 일정을 하나씩 추가하고, 납부하거나 갱신하면 일정을 옮깁니다. Motoor가 이미 알려 드리므로 일정에는 자체 알림이 없습니다. 정비 알림은 정해진 날짜가 아니라 주행 거리에 따라 달라지므로 추가되지 않습니다. 일정을 다시 없애려면 스위치를 끄고 <strong>삭제</strong>를 선택하세요.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Premium을 구매했는데 활성화되지 않아요</summary>
 <div>
 <p>구매할 때 사용한 것과 같은 계정으로 로그인한 상태에서 <strong>설정 → Premium → 구매 복원</strong>을 여세요. 그래도 해결되지 않으면 Google Play 또는 App Store 영수증에 있는 주문 번호를 이메일로 보내 주세요.</p>

@@ -47,6 +47,13 @@ description: "Jawaban atas pertanyaan umum, dan jalur langsung ke orang yang mem
 </details>
 
 <details class="mt-faq">
+<summary>Bisakah Motoor menambahkan tanggal perpanjangan ke kalender saya?</summary>
+<div>
+<p>Bisa, di Android dan di semua paket. Buka <strong>Pengaturan → Tambahkan perpanjangan ke kalender</strong>, izinkan akses kalender, lalu pilih kalendernya. Jika Anda memilih kalender akun Google, tanggalnya juga muncul di Google Kalender pada perangkat Anda yang lain. Motoor menambahkan satu acara sehari penuh untuk setiap perpanjangan pajak, asuransi, uji KIR, SIM, dan lainnya, lalu memindahkannya saat Anda membayar atau memperpanjang. Acara tersebut tidak punya pengingat sendiri, karena Motoor sudah mengingatkan Anda. Pengingat servis tidak ditambahkan, karena jatuh temponya bergantung pada jarak tempuh, bukan tanggal tetap. Untuk menghapus acaranya, matikan sakelar lalu pilih <strong>Hapus</strong>.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Saya sudah membeli Premium tetapi belum terbuka</summary>
 <div>
 <p>Buka <strong>Pengaturan → Premium → Pulihkan pembelian</strong> saat masuk dengan akun yang sama dengan yang Anda gunakan untuk membeli. Jika belum berhasil, kirim email kepada kami dengan nomor pesanan dari struk Google Play atau App Store Anda.</p>

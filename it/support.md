@@ -47,6 +47,13 @@ description: Risposte alle domande più comuni e un contatto diretto con la pers
 </details>
 
 <details class="mt-faq">
+<summary>Motoor può aggiungere le date dei rinnovi al mio calendario?</summary>
+<div>
+<p>Sì, su Android e con ogni piano. Apri <strong>Impostazioni → Aggiungi rinnovi al calendario</strong>, consenti l’accesso al calendario e scegline uno. Se scegli il calendario del tuo account Google, le date compaiono anche in Google Calendar sugli altri tuoi dispositivi. Motoor aggiunge un evento di un’intera giornata per ogni rinnovo di bollo, assicurazione, revisione, patente e altro, e lo sposta quando paghi o rinnovi. Gli eventi non hanno un avviso proprio, perché Motoor ti avvisa già. I promemoria di manutenzione non vengono aggiunti, perché dipendono da quanto guidi e non da una data fissa. Per togliere gli eventi, disattiva l’interruttore e scegli <strong>Rimuovi</strong>.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Ho acquistato Premium ma non è sbloccato</summary>
 <div>
 <p>Apri <strong>Impostazioni → Premium → Ripristina acquisto</strong> dopo aver effettuato l’accesso con lo stesso account con cui l’hai acquistato. Se non funziona, scrivici indicando il numero d’ordine della ricevuta di Google Play o dell’App Store.</p>

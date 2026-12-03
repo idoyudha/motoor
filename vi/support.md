@@ -47,6 +47,13 @@ description: "Giải đáp các câu hỏi thường gặp, và kênh liên hệ
 </details>
 
 <details class="mt-faq">
+<summary>Motoor có thể thêm ngày gia hạn vào lịch của tôi không?</summary>
+<div>
+<p>Có, trên Android và ở mọi gói. Mở <strong>Cài đặt → Thêm gia hạn vào lịch</strong>, cho phép truy cập lịch và chọn một lịch. Nếu bạn chọn lịch của tài khoản Google, các ngày này cũng hiện trong Google Lịch trên các thiết bị khác của bạn. Motoor thêm một sự kiện cả ngày cho mỗi lần gia hạn thuế, bảo hiểm, đăng kiểm, bằng lái và các khoản khác, rồi dời sự kiện khi bạn thanh toán hoặc gia hạn. Sự kiện không có cảnh báo riêng, vì Motoor đã nhắc bạn. Nhắc nhở bảo dưỡng không được thêm vào, vì chúng phụ thuộc vào quãng đường bạn đi chứ không phải một ngày cố định. Để xóa các sự kiện, hãy tắt công tắc và chọn <strong>Xóa</strong>.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Tôi đã mua Premium nhưng chưa được mở khóa</summary>
 <div>
 <p>Mở <strong>Cài đặt → Premium → Khôi phục giao dịch mua</strong> khi đang đăng nhập bằng đúng tài khoản mà bạn đã dùng để mua. Nếu vẫn không được, hãy gửi email cho chúng tôi kèm mã đơn hàng trên biên lai Google Play hoặc App Store của bạn.</p>

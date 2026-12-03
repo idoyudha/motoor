@@ -113,6 +113,9 @@ Các dịch vụ Firebase do Google vận hành và có thể xử lý dữ li�
 | Thông báo | Để nhắc bạn khi đến hạn bảo dưỡng hoặc gia hạn | Nhắc nhở vẫn hiển thị trong ứng dụng |
 | Máy ảnh | Để chụp ảnh hóa đơn và xe | Bạn có thể chọn ảnh hoặc tệp có sẵn |
 | Ảnh và tệp | Để đính kèm ảnh hoặc PDF bạn đã có | Bạn có thể dùng máy ảnh thay thế |
+| Lịch (Android, chỉ khi bạn bật đồng bộ lịch) | Để thêm ngày đến hạn thuế, bảo hiểm, đăng kiểm và bằng lái vào một lịch trên điện thoại của bạn | Nhắc nhở gia hạn vẫn hiện trong ứng dụng |
+
+Nếu bạn bật đồng bộ lịch, Motoor thêm một sự kiện cho mỗi lần gia hạn vào lịch bạn chọn, chỉ gồm loại gia hạn, tên xe, ngày đến hạn và một liên kết quay lại ứng dụng. Công ty bảo hiểm, số hợp đồng và tệp của bạn không bao giờ được thêm vào. Lịch đó do điện thoại của bạn hoặc tài khoản sở hữu nó (ví dụ Google) quản lý theo chính sách quyền riêng tư của nhà cung cấp đó; Motoor không đọc các sự kiện khác của bạn và không gửi gì về lịch của bạn lên máy chủ của chúng tôi.
 
 Motoor không yêu cầu quyền truy cập vị trí, danh bạ, micrô hay nhật ký cuộc gọi của bạn. Nếu bạn bật khóa sinh trắc học, vân tay hoặc khuôn mặt của bạn được điện thoại kiểm tra; Motoor không bao giờ nhận được dữ liệu đó.
 

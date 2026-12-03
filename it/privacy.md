@@ -113,6 +113,9 @@ I servizi Firebase sono gestiti da Google e possono trattare dati al di fuori de
 | Notifiche | Per ricordarti quando è previsto un intervento o un rinnovo | I promemoria vengono comunque mostrati nell’app |
 | Fotocamera | Per fotografare scontrini e veicoli | Puoi scegliere foto o file esistenti |
 | Foto e file | Per allegare una foto o un PDF che hai già | Puoi usare la fotocamera |
+| Calendario (Android, solo se attivi la sincronizzazione con il calendario) | Per aggiungere le scadenze di bollo, assicurazione, revisione e patente a un calendario sul tuo telefono | I rinnovi continuano a ricordarteli nell’app |
+
+Se attivi la sincronizzazione con il calendario, Motoor aggiunge un evento per ogni rinnovo al calendario che scegli, con solo il tipo di rinnovo, il nome del veicolo, la data di scadenza e un link per tornare all’app. La compagnia assicurativa, il numero di polizza e i tuoi file non vengono mai aggiunti. Quel calendario è gestito dal tuo telefono o dall’account a cui appartiene (per esempio Google), secondo l’informativa sulla privacy di quel fornitore; Motoor non legge gli altri tuoi eventi e non invia nulla sul tuo calendario al nostro server.
 
 Motoor non chiede l’accesso alla tua posizione, ai contatti, al microfono o al registro chiamate. Se attivi il blocco biometrico, l’impronta digitale o il volto vengono verificati dal telefono; Motoor non li riceve mai.
 

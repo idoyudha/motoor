@@ -47,6 +47,13 @@ description: Les réponses aux questions fréquentes, et une ligne directe avec 
 </details>
 
 <details class="mt-faq">
+<summary>Motoor peut-il ajouter mes dates de renouvellement à mon agenda ?</summary>
+<div>
+<p>Oui, sur Android et avec tous les forfaits. Ouvrez <strong>Réglages → Ajouter les renouvellements à l’agenda</strong>, autorisez l’accès à l’agenda et choisissez-en un. Si vous choisissez l’agenda de votre compte Google, les dates apparaissent aussi dans Google Agenda sur vos autres appareils. Motoor ajoute un événement sur la journée entière pour chaque renouvellement de taxe, d’assurance, de contrôle technique, de permis de conduire et autre, et le déplace quand vous payez ou renouvelez. Les événements n’ont pas d’alerte propre, car Motoor vous prévient déjà. Les rappels d’entretien ne sont pas ajoutés, car ils dépendent des kilomètres parcourus et non d’une date fixe. Pour retirer les événements, désactivez l’interrupteur et choisissez <strong>Retirer</strong>.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>J’ai acheté Premium mais il n’est pas débloqué</summary>
 <div>
 <p>Ouvrez <strong>Réglages → Premium → Restaurer l’achat</strong> en étant connecté au même compte que celui utilisé pour l’achat. Si cela ne fonctionne pas, écrivez-nous en indiquant le numéro de commande figurant sur votre reçu Google Play ou App Store.</p>

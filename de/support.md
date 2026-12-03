@@ -47,6 +47,13 @@ description: Antworten auf häufige Fragen und ein direkter Draht zu der Person,
 </details>
 
 <details class="mt-faq">
+<summary>Kann Motoor meine Verlängerungstermine in meinen Kalender eintragen?</summary>
+<div>
+<p>Ja, unter Android und in jedem Tarif. Öffnen Sie <strong>Einstellungen → Verlängerungen in Kalender eintragen</strong>, erlauben Sie den Kalenderzugriff und wählen Sie einen Kalender. Wählen Sie den Kalender Ihres Google-Kontos, erscheinen die Termine auch in Google Kalender auf Ihren anderen Geräten. Motoor trägt für jede Verlängerung von Kfz-Steuer, Versicherung, Hauptuntersuchung, Führerschein und Sonstigem einen ganztägigen Termin ein und verschiebt ihn, wenn Sie bezahlen oder verlängern. Die Termine haben keinen eigenen Alarm, weil Motoor Sie bereits erinnert. Wartungserinnerungen werden nicht eingetragen, weil sie davon abhängen, wie viel Sie fahren, nicht von einem festen Datum. Um die Termine wieder zu entfernen, schalten Sie den Schalter aus und wählen Sie <strong>Entfernen</strong>.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Ich habe Premium gekauft, aber es ist nicht freigeschaltet</summary>
 <div>
 <p>Öffnen Sie <strong>Einstellungen → Premium → Kauf wiederherstellen</strong>, während Sie mit demselben Konto angemeldet sind, mit dem Sie gekauft haben. Wenn das nicht hilft, schreiben Sie uns eine E-Mail mit der Bestellnummer aus Ihrem Google-Play- oder App-Store-Beleg.</p>

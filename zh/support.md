@@ -47,6 +47,13 @@ description: 常见问题解答，以及直接联系 Motoor 开发者的渠道�
 </details>
 
 <details class="mt-faq">
+<summary>Motoor 能把续期日期添加到我的日历吗？</summary>
+<div>
+<p>可以，在 Android 上，所有套餐均可使用。打开<strong>设置 → 将续期添加到日历</strong>，允许访问日历，然后选择一个日历。如果你选择 Google 账号的日历，这些日期也会显示在你其他设备上的 Google 日历中。Motoor 会为每项税费、保险、年检、驾照及其他续期添加一个全天日程，并在你缴费或续期时移动它。日程本身不带提醒，因为 Motoor 已经会提醒你。保养提醒不会添加，因为它们取决于你的行驶里程，而不是固定日期。如需移除这些日程，关闭开关并选择<strong>移除</strong>。</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>我购买了 Premium，但没有解锁</summary>
 <div>
 <p>请在登录购买时所用的同一个账户的情况下，打开 <strong>设置 → Premium → 恢复购买</strong>。如果仍然无效，请将 Google Play 或 App Store 收据上的订单号通过电子邮件发给我们。</p>

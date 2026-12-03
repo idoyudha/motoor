@@ -47,6 +47,13 @@ description: "Sık sorulan soruların yanıtları ve Motoor’u yapan kişiye do
 </details>
 
 <details class="mt-faq">
+<summary>Motoor yenileme tarihlerimi takvimime ekleyebilir mi?</summary>
+<div>
+<p>Evet, Android’de ve tüm planlarda. <strong>Ayarlar → Yenilemeleri takvime ekle</strong> bölümünü açın, takvim erişimine izin verin ve bir takvim seçin. Google hesabınızın takvimini seçerseniz tarihler diğer cihazlarınızdaki Google Takvim’de de görünür. Motoor her vergi, sigorta, muayene, ehliyet ve diğer yenileme için tüm gün süren bir etkinlik ekler ve ödeme ya da yenileme yaptığınızda onu taşır. Motoor sizi zaten hatırlattığı için etkinliklerin kendi uyarısı yoktur. Bakım hatırlatıcıları eklenmez, çünkü sabit bir tarihe değil, ne kadar yol yaptığınıza bağlıdır. Etkinlikleri kaldırmak için anahtarı kapatın ve <strong>Kaldır</strong>’ı seçin.</p>
+</div>
+</details>
+
+<details class="mt-faq">
 <summary>Premium satın aldım ama açılmadı</summary>
 <div>
 <p>Satın alırken kullandığınız hesapla giriş yapmışken <strong>Ayarlar → Premium → Satın alımı geri yükle</strong> yolunu izleyin. Bu işe yaramazsa Google Play veya App Store makbuzunuzdaki sipariş numarasıyla bize e-posta gönderin.</p>

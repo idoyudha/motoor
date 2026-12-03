@@ -113,6 +113,9 @@ Firebase hizmetleri Google tarafından işletilir ve verileri Endonezya dışın
 | Bildirimler | Bir bakımın veya yenilemenin zamanı geldiğinde size hatırlatmak için | Hatırlatıcılar yine uygulama içinde görünür |
 | Kamera | Fişlerin ve araçların fotoğrafını çekmek için | Bunun yerine mevcut fotoğrafları veya dosyaları seçebilirsiniz |
 | Fotoğraflar ve dosyalar | Zaten sahip olduğunuz bir fotoğrafı veya PDF’yi eklemek için | Bunun yerine kamerayı kullanabilirsiniz |
+| Takvim (Android, yalnızca takvim eşitlemeyi açarsanız) | Vergi, sigorta, muayene ve ehliyet son tarihlerini telefonunuzdaki bir takvime eklemek için | Yenileme hatırlatıcıları uygulama içinde gelmeye devam eder |
+
+Takvim eşitlemeyi açarsanız Motoor, seçtiğiniz takvime her yenileme için bir etkinlik ekler; etkinlikte yalnızca yenileme türü, araç adı, son tarih ve uygulamaya dönüş bağlantısı bulunur. Sigorta şirketiniz, poliçe numaranız ve dosyalarınız asla eklenmez. Bu takvim, telefonunuz ya da ait olduğu hesap (örneğin Google) tarafından o sağlayıcının gizlilik politikasına göre yönetilir; Motoor diğer etkinliklerinizi okumaz ve takviminizle ilgili hiçbir şeyi sunucumuza göndermez.
 
 Motoor konumunuza, kişilerinize, mikrofonunuza veya arama geçmişinize erişim istemez. Biyometrik kilidi açarsanız parmak iziniz veya yüzünüz telefonunuz tarafından doğrulanır; Motoor bunları asla almaz.
 

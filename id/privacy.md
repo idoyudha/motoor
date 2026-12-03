@@ -113,6 +113,9 @@ Layanan Firebase dijalankan oleh Google dan dapat memproses data di luar Indones
 | Notifikasi | Untuk mengingatkan Anda saat servis atau perpanjangan jatuh tempo | Pengingat tetap tampil di dalam aplikasi |
 | Kamera | Untuk memotret struk dan kendaraan | Anda dapat memilih foto atau file yang sudah ada |
 | Foto dan file | Untuk melampirkan foto atau PDF yang sudah Anda miliki | Anda dapat menggunakan kamera sebagai gantinya |
+| Kalender (Android, hanya jika Anda mengaktifkan sinkronisasi kalender) | Untuk menambahkan tanggal jatuh tempo pajak, asuransi, uji KIR, dan SIM ke kalender di ponsel Anda | Perpanjangan tetap diingatkan di dalam aplikasi |
+
+Jika Anda mengaktifkan sinkronisasi kalender, Motoor menambahkan satu acara untuk setiap perpanjangan ke kalender yang Anda pilih, hanya berisi jenis perpanjangan, nama kendaraan, tanggal jatuh tempo, dan tautan kembali ke aplikasi. Nama asuransi, nomor polis, dan file Anda tidak pernah ditambahkan. Kalender tersebut dikelola oleh ponsel Anda atau akun pemiliknya (misalnya Google), sesuai kebijakan privasi penyedia itu; Motoor tidak membaca acara Anda yang lain dan tidak mengirim apa pun tentang kalender Anda ke server kami.
 
 Motoor tidak meminta akses ke lokasi, kontak, mikrofon, atau log panggilan Anda. Jika Anda mengaktifkan kunci biometrik, sidik jari atau wajah Anda diperiksa oleh ponsel Anda; Motoor tidak pernah menerimanya.
 
